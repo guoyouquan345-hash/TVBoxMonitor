@@ -16,6 +16,7 @@ ROOT = "http://127.0.0.1:8763/"
 FRONT = "https://7337.kstore.vip/xw/py/" + urllib.parse.quote("央库云.py")
 DIGEST = "4b36db867c2c548218ec6e105bfec3474350e0a7ac1e21affce715443a4fc554"
 PAGES = {}
+RECEIVED = set()
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -24,6 +25,7 @@ class Handler(BaseHTTPRequestHandler):
         if key not in PAGES:
             self.send_error(404)
             return
+        RECEIVED.add(key)
         data = PAGES[key]
         print("GET local fixture", key)
         self.send_response(200)
@@ -46,6 +48,7 @@ def shell(*a):
 
 
 def tap(node):
+    print('tap',node.get('id'),node['bounds'],node.get('focused'))
     x, y, r, b = map(int, re.findall(r'\d+', node['bounds']))
     shell('input', 'tap', (x+r)//2, (y+b)//2)
     time.sleep(1)
@@ -96,14 +99,22 @@ def load(address):
     if not setting: return None
     tap(setting)
     rows = ui('SETTINGS')
+    if find(rows,texts=['Setting','设置']) and not find(rows,ids=['vod']):
+        key(23)
+        rows = ui('SETTINGS2')
     entry = find(rows, ids=['vod'],texts=['点播','Vod','VOD','On Demand','點播'])
     if not entry:return None
     tap(entry)
     rows = ui('ADD')
+    if not any('EditText' in n['class'] for n in rows):
+        key(23)
+        rows=ui('ADD2')
     box = next((n for n in rows if 'EditText' in n['class']),None)
     if not box:
         print("No subscription dialog")
         return None
+    print('inputs', [(n['id'],n['bounds'],n['focused']) for n in rows if 'EditText' in n['class']])
+    box=next((n for n in rows if 'EditText' in n['class'] and n['id'] in ('url','address','api')),box)
     tap(box)
     shell('input','text',address)
     if 'mInputShown=true' in shell('dumpsys','input_method'):
@@ -111,14 +122,19 @@ def load(address):
     form = ui('FORM')
     print('fields',[(n['id'],n['caption']==address) for n in form if 'EditText' in n['class']])
     confirm = find(form,ids=['positive'],texts=['确定','OK','Ok','Confirm','確定','Done','Save','Apply'])
-    if not confirm:return None
-    tap(confirm)
+    if confirm:
+        tap(confirm)
+        time.sleep(.8)
+        if not RECEIVED: key(23)
+    else:
+        key(66)
     time.sleep(7)
     rows = ui('AFTER')
     if find(rows,ids=['vod'],texts=['点播','Vod','VOD','On Demand','點播']):
         key(4)
         time.sleep(4)
         rows = ui('BACK')
+    if not RECEIVED: return None
     return rows
 
 
@@ -128,7 +144,9 @@ def choose(rows,site):
         target = item()
         if target: break
         tab = find(rows,texts=['纪录片','机智过人第三季','CCTV-9纪录','CCTV-9 纪录','CCTV-9','电影','院线电影','故事片','Movies'])
-        if tab:tap(tab)
+        if tab:
+            tap(tab)
+            if i==1:key(23)
         elif i==0 and find(rows,texts=['Home','首页']):tap(find(rows,texts=['Home','首页']))
         else: break
         time.sleep(4)
@@ -144,6 +162,10 @@ def choose(rows,site):
     tap(target)
     time.sleep(6)
     rows=ui('DETAIL')
+    if 'HomeActivity' in shell('dumpsys','activity','top').split('ACTIVITY ')[-1][:100] or find(rows,texts=['Setting','设置']):
+        key(23)
+        time.sleep(4)
+        rows=ui('DETAIL2')
     return True
 
 
@@ -154,6 +176,7 @@ def run():
     Thread(target=server.serve_forever,daemon=True).start()
     adb('reverse','tcp:8763','tcp:8763')
     for site in fixture(PAGES,ROOT):
+        RECEIVED.clear()
         print('TEST',site['key'])
         shell('am','force-stop',APP)
         shell('pm','clear',APP)
@@ -166,7 +189,7 @@ def run():
             rows=load(ROOT+config)
             if not rows:
                 print('NO IMPORT')
-                break
+                raise RuntimeError('no import')
             selected=choose(rows, site)
             frames=observe(shell,ui)
             print('RESULT',site['key'], 'selected',selected,'frames',frames)

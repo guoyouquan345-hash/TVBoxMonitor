@@ -77,6 +77,8 @@ jobs:
           adb install -g "$RUNNER_TEMP/ok.apk"
           adb shell dumpsys package com.fongmi.android.tv | grep -E 'versionCode=|versionName='
       - name: Verify through the TV user interface
-        run: python3 -u checks/ui516.py
+        run: |
+          python3 checks/public.py
+          python3 -u checks/ui516.py
       - if: always()
         run: adb emu kill || true

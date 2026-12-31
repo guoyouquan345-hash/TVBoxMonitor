@@ -1,0 +1,48 @@
+name: 'OK 5.1.6 · 电视端兼容性实测'
+on:
+  push:
+    branches: ['verify/ok516']
+permissions:
+  contents: read
+concurrency:
+  group: tvbox-test-516
+  cancel-in-progress: false
+jobs:
+  player:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare a disposable Android 11 device
+        run: |
+          set -euo pipefail
+          if [[ ! -w /dev/kvm ]]; then
+            sudo chgrp "$(id -gn)" /dev/kvm
+            sudo chmod g+rw /dev/kvm
+          fi
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          image='system-images;android-30;google_apis;x86_64'
+          sdkmanager --install "emulator" "platform-tools" "$image" > "$RUNNER_TEMP/setup.log" || { tail -c 700 "$RUNNER_TEMP/setup.log"; exit 1; }
+          avdmanager create avd --name ok516 --package "$image" --device pixel --force <<< no
+          emulator @ok516 -no-window -no-snapshot -no-audio -no-boot-anim -no-metrics -gpu swiftshader_indirect -camera-back none -camera-front none -cores 2 -memory 3072 > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          curl -sSfL --max-time 120 -o "$RUNNER_TEMP/ok.apk" 'https://github.com/taofuli8/ok-tvbox/releases/download/v5.1.6/OK-TV-5.1.6-arm32.apk'
+          echo "f61b88eefa6dd34bb2ef13bab593af35e2af33d220c2f6b6deb9d08d285ee9ab  $RUNNER_TEMP/ok.apk" | sha256sum -c -
+          timeout 210 bash -c 'adb wait-for-device; until [[ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r")" == "1" ]]; do sleep 3; done' || { tail -20 "$RUNNER_TEMP/emulator.log"; exit 1; }
+          adb shell getprop ro.product.cpu.abilist | grep armeabi-v7a
+          adb shell wm size 540x960
+          adb shell wm density 160
+          adb shell settings put system accelerometer_rotation 0
+          adb shell settings put system user_rotation 1
+          adb shell settings put system screen_off_timeout 1800000
+          for k in animator_duration_scale transition_animation_scale window_animation_scale; do adb shell settings put global "$k" 0; done
+          adb shell input keyevent 82
+          adb install -g "$RUNNER_TEMP/ok.apk"
+          adb shell dumpsys package com.fongmi.android.tv | grep -E 'versionCode=|versionName='
+      - name: Verify through the TV user interface
+        run: python3 -u checks/ui516.py
+      - if: always()
+        run: adb emu kill || true

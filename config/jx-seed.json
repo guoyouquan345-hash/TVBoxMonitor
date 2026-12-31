@@ -1,0 +1,844 @@
+{
+  "notice": "嘉兴单仓已载入。直播可切换至「嘉兴与浙江 · 本地台」。",
+  "sites": [
+    {
+      "key": "jx_bf",
+      "name": "暴风",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_lz",
+      "name": "量子",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "记录片",
+        "国产动漫",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_dytt",
+      "name": "电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "记录片",
+        "国产动漫",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_ff",
+      "name": "非凡",
+      "type": 1,
+      "api": "https://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "记录片",
+        "国产动漫",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_js",
+      "name": "极速",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "内地剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "动画片",
+        "记录片",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_bd",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "大陆剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_uku",
+      "name": "尤酷资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "犯罪片",
+        "奇幻片",
+        "记录片",
+        "动漫电影",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "海外剧",
+        "综艺"
+      ]
+    },
+    {
+      "key": "jx_gs",
+      "name": "光速",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "大陆剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "记录片",
+        "动漫电影",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_hn",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "纪录片",
+        "动漫电影",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_xl",
+      "name": "新浪资源",
+      "type": 1,
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "大陆剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "动画片",
+        "纪录片",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_md",
+      "name": "魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "悬疑片",
+        "犯罪片",
+        "记录片",
+        "古装片",
+        "家庭片",
+        "历史片",
+        "国产动漫",
+        "动漫电影",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_jl",
+      "name": "巨量",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "内地剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "冒险片",
+        "动画片",
+        "纪录片",
+        "家庭片",
+        "历史片",
+        "动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_sn",
+      "name": "索尼资源",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "港剧",
+        "台剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_xk",
+      "name": "星光",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "电视剧",
+        "电影",
+        "动漫",
+        "综艺"
+      ]
+    },
+    {
+      "key": "jx_ty",
+      "name": "天涯",
+      "type": 1,
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_wj",
+      "name": "无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "韩国剧",
+        "日本剧",
+        "泰剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_zd",
+      "name": "最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "港剧",
+        "台剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    },
+    {
+      "key": "jx_sd",
+      "name": "闪电",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "港剧",
+        "台剧",
+        "剧情片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "动画片",
+        "纪录片",
+        "国产动漫",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "泰剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "欧美综艺",
+        "大陆综艺"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "央视卫视 · 综合",
+      "type": 0,
+      "url": "https://urlzf.zone.id/iptv-api/output/user_result.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "嘉兴与浙江 · 本地台",
+      "type": 0,
+      "timeout": 12,
+      "groups": [
+        {
+          "name": "嘉兴与浙江",
+          "channel": [
+            {
+              "number": "001",
+              "name": "嘉兴新闻综合",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/jiaxingds.m3u8"
+              ]
+            },
+            {
+              "number": "002",
+              "name": "浙江卫视",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
+                "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8"
+              ]
+            },
+            {
+              "number": "003",
+              "name": "钱江都市",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel021080Pnew.m3u8"
+              ]
+            },
+            {
+              "number": "004",
+              "name": "浙江经济生活",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel03720Pnew.m3u8"
+              ]
+            },
+            {
+              "number": "005",
+              "name": "浙江教科影视",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel041080Pnew.m3u8"
+              ]
+            },
+            {
+              "number": "006",
+              "name": "浙江新闻",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8"
+              ]
+            },
+            {
+              "number": "007",
+              "name": "浙江国际",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel101080Pnew.m3u8"
+              ]
+            },
+            {
+              "number": "008",
+              "name": "之江纪录",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/channel121080Pnew.m3u8"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "浙江城市台",
+          "channel": [
+            {
+              "number": "009",
+              "name": "湖州台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/huzhouds.m3u8"
+              ]
+            },
+            {
+              "number": "010",
+              "name": "金华台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/jinhuads.m3u8"
+              ]
+            },
+            {
+              "number": "011",
+              "name": "温州台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/wenzhouds.m3u8"
+              ]
+            },
+            {
+              "number": "012",
+              "name": "舟山台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/zhoushands.m3u8"
+              ]
+            },
+            {
+              "number": "013",
+              "name": "衢州台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/quzhouds.m3u8"
+              ]
+            },
+            {
+              "number": "014",
+              "name": "丽水台",
+              "urls": [
+                "https://ali-xwl.cztv.com/live/lishuids.m3u8"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "卫视频道",
+          "channel": [
+            {
+              "number": "015",
+              "name": "河北卫视",
+              "urls": [
+                "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8"
+              ]
+            },
+            {
+              "number": "016",
+              "name": "东方卫视",
+              "urls": [
+                "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+              ]
+            },
+            {
+              "number": "017",
+              "name": "甘肃卫视",
+              "urls": [
+                "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
+              ]
+            },
+            {
+              "number": "018",
+              "name": "延边卫视",
+              "urls": [
+                "https://srs.iyb983.cn/video/CYS/index.m3u8"
+              ]
+            },
+            {
+              "number": "019",
+              "name": "西藏藏语卫视",
+              "urls": [
+                "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "央视国际",
+          "channel": [
+            {
+              "number": "020",
+              "name": "CCTV-4 欧洲",
+              "urls": [
+                "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8"
+              ]
+            },
+            {
+              "number": "021",
+              "name": "CGTN 英语",
+              "urls": [
+                "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+              ]
+            },
+            {
+              "number": "022",
+              "name": "CGTN 纪录",
+              "urls": [
+                "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8"
+              ]
+            },
+            {
+              "number": "023",
+              "name": "CCTV+ 1",
+              "urls": [
+                "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8"
+              ]
+            },
+            {
+              "number": "024",
+              "name": "CCTV+ 2",
+              "urls": [
+                "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "浙江及各地台 · IPv4",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "央视卫视 · Guovin",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "央视卫视 · 综合备用",
+      "type": 0,
+      "url": "https://raw.liucn.cc/box/libs/tv/tvlive.txt",
+      "timeout": 12
+    },
+    {
+      "name": "全国频道 · JianghaoPi",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/JianghaoPi/my-tvbox-sources@main/output/live.txt",
+      "timeout": 12
+    },
+    {
+      "name": "全国频道 · EPG",
+      "type": 0,
+      "url": "https://epg.pw/test_channels.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "各省卫视 · 多线路",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/dom_2.txt",
+      "timeout": 12
+    },
+    {
+      "name": "央视频道 · Kimentanm",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "综合直播 · Supprise",
+      "type": 0,
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "timeout": 12
+    },
+    {
+      "name": "移动频道 · 地区受限",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/dom_1.txt",
+      "timeout": 12
+    },
+    {
+      "name": "央视卫视 · 仅 IPv6",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/dom_4.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "中文频道 · IPTV",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "国内频道 · 备用",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/live/dom_5.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "虎牙 · 一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "斗鱼 · 一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "timeout": 12
+    }
+  ],
+  "parses": []
+}

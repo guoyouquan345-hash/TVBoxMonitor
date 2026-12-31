@@ -1,0 +1,64 @@
+{
+  "add_after_days": 2,
+  "remove_after_days": 3,
+  "min_healthy_percent": 65,
+  "max_new_per_group": 3,
+  "feeds": {
+    "TVboxorg": [
+      "https://www.tvbox.org/cfg/official.json",
+      "https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json"
+    ],
+    "JianghaoPi": [
+      "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json"
+    ],
+    "fswws": [
+      "https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/tvbox.json"
+    ],
+    "TVBoxAgg-vod": [
+      "https://raw.githubusercontent.com/guoyouquan345-hash/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD-%E9%87%87%E9%9B%86%E7%AB%99.json"
+    ],
+    "TVBoxAgg-live": [
+      "https://raw.githubusercontent.com/guoyouquan345-hash/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/live.json"
+    ]
+  },
+  "weekly_feeds": {
+    "SmallMain": [
+      "https://raw.githubusercontent.com/smallmain/moontv-aggr-config/main/lite.json"
+    ],
+    "Heardic": [
+      "https://raw.githubusercontent.com/heardic/MoonTV-config/main/jin18.json"
+    ],
+    "Hafrey": [
+      "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/jin18.json"
+    ],
+    "Tel9980": [
+      "https://raw.githubusercontent.com/tel9980/LunaTV-config/main/jin18.json"
+    ]
+  },
+  "regional_lists": [
+    {
+      "name": "嘉兴移动 · 地区线路",
+      "url": "https://cdn.jsdmirror.com/gh/Xuaner183/Zhejiang-CMCC-IPTV@main/Zhejiang-Jiaxing-CMCC-IPTV.m3u"
+    },
+    {
+      "name": "浙江移动 · 地区线路",
+      "url": "https://cdn.jsdmirror.com/gh/aefa6/IPTV@release/tv.m3u"
+    },
+    {
+      "name": "央视卫视 · IPv6 备用",
+      "url": "https://cdn.jsdmirror.com/gh/tanbechumi-sketch/my-tv-iptv@main/output/ipv6.m3u"
+    },
+    {
+      "name": "纪录频道",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u"
+    },
+    {
+      "name": "科学频道",
+      "url": "https://iptv-org.github.io/iptv/categories/science.m3u"
+    },
+    {
+      "name": "粤语频道",
+      "url": "https://iptv-org.github.io/iptv/languages/yue.m3u"
+    }
+  ]
+}

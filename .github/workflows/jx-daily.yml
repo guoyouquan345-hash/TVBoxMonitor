@@ -1,0 +1,49 @@
+name: 嘉兴订阅每日维护
+
+on:
+  schedule:
+    - cron: '37 20 * * *'  # 04:37 China Standard Time (UTC+8)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/jx-daily.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-monitor
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline tests
+        run: |
+          python -m pip install 'requests>=2.32,<3'
+          python -m unittest discover -s tests -v
+      - name: Check endpoints and build subscription
+        run: |
+          python daily.py --write
+          python -m json.tool jx.json > /dev/null
+          cat output/jx-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish checked files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- jx.json output/jx-state.json output/jx-report.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "每日检查嘉兴订阅 $(TZ=Asia/Shanghai date +%F)"
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:main

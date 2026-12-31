@@ -1,0 +1,49 @@
+name: TVBoxMonitor manual validation (schedule disabled)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tvbox-monitor
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Self-test pipeline (fixture is not playable)
+        run: python main.py --self-test
+      - name: Verify outputs
+        run: |
+          test -s output/report.md
+          test -s output/report.xlsx
+          test -s output/latest.json
+          python -m json.tool output/latest.json > /dev/null
+          grep -q 'SELF-TEST ONLY' output/latest.json
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: tvbox-monitor-self-test-${{ github.run_number }}
+          path: |
+            output/report.md
+            output/report.xlsx
+            output/latest.json
+            output/status.json
+            output/SELF_TEST_ONLY.txt
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit validation outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "test: validate TVBoxMonitor output pipeline"
+          git push

@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "timeout_seconds": 15,
+    "max_response_bytes": 5242880,
+    "minimum_score": 80,
+    "consecutive_failures_to_quarantine": 2,
+    "check_declared_dependencies": true,
+    "user_agent": "TVBoxMonitor/1.0"
+  },
+  "sources": [
+    {"id":"qist-jsm","name":"qist/tvbox jsm.json","url":"https://raw.githubusercontent.com/qist/tvbox/master/jsm.json","enabled":false,"authorized":false},
+    {"id":"tvboxorg","name":"TVboxorg official.json","url":"https://www.tvbox.org/cfg/official.json","enabled":false,"authorized":false},
+    {"id":"jianghaopi","name":"JianghaoPi aggregate.json","url":"https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json","enabled":false,"authorized":false},
+    {"id":"fswws","name":"fswws tvbox.json","url":"https://fastly.jsdelivr.net/gh/fswws/tvbox-source@main/tvbox.json","enabled":false,"authorized":false}
+  ]
+}

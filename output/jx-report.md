@@ -4,12 +4,12 @@
 
 | 类型 | 在用通过 / 检查 | 待选通过 / 检查 | 加入 | 移除 | 发布 |
 |---|---:|---:|---:|---:|---:|
-| 点播接口 | 18 / 18 | 24 / 53 | 0 | 0 | 18 |
-| 外部直播列表 | 15 / 15 | 33 / 63 | 0 | 0 | 15 |
+| 点播接口 | 28 / 28 | 0 / 41 | 0 | 0 | 28 |
+| 外部直播列表 | 27 / 27 | 11 / 50 | 0 | 0 | 27 |
 | 内置直播线路 | 25 / 25 | 0 / 0 | 0 | 0 | 25 |
 
 - 每周复检已执行，两轮结果不一致时保留原配置。
 
-候选清单　TVboxorg ✓ · JianghaoPi ✓ · fswws ✓ · TVBoxAgg-vod ✓ · TVBoxAgg-live ✓ · SmallMain ✓ · Heardic ✓ · Hafrey ✓ · Tel9980 ✓
+候选清单　TVboxorg ✓ · JianghaoPi ✓ · fswws ✓ · TVBoxAgg-vod ✓ · TVBoxAgg-live ✓ · SmallMain ✓ · Heardic ✓ · Hafrey ✓ · Tel9980 ✓ · WDXwang ✓
 
 外部直播列表按入口计数，内置频道同台多条线路分别计数。只验证接口和清单，未在嘉兴移动实播。

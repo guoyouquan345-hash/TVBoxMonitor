@@ -873,6 +873,163 @@
         "奇幻片",
         "海外剧"
       ]
+    },
+    {
+      "name": "央视网 · 纪录片与剧集",
+      "type": 3,
+      "key": "DOCJS",
+      "api": "https://cdn.jsdmirror.com/gh/guoyouquan345-hash/TVBoxMonitor@a7a6e92962ddd948c094d0533fc82cd3a6d235c0/checks/cctv.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "CNTV",
+      "name": "央视 · 栏目精选",
+      "type": 3,
+      "api": "csp_CntvSpider",
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "CCTV9",
+      "name": "央视 · 按频道回看",
+      "type": 3,
+      "api": "csp_CCTV",
+      "jar": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/HCCX.jar",
+      "ext": "https://raw.githubusercontent.com/liu673cn/box/main/libs/hccx/央视大全.json",
+      "searchable": 0,
+      "filterable": 0,
+      "quickSearch": 0
+    },
+    {
+      "name": "央视 · 机智过人",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/央视影视.py",
+      "categories": [
+        "机智过人第三季"
+      ],
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "key": "COLUMNS"
+    },
+    {
+      "key": "ShortHema",
+      "name": "河马短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "Hxq",
+      "name": "韩小圈",
+      "type": 3,
+      "api": "csp_Hxq",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "Bdjmcc",
+      "name": "北斗",
+      "type": 3,
+      "api": "csp_Bdjmcc",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "HuaYi",
+      "name": "华谊",
+      "type": 3,
+      "api": "csp_HuaYi",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "Ikanbot",
+      "name": "爱看机器人",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ShortWeiguan",
+      "name": "围观短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "Dmbs",
+      "name": "动漫巴士",
+      "type": 3,
+      "api": "csp_Dmbs",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "Duboku",
+      "name": "独播",
+      "type": 3,
+      "api": "csp_Duboku",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ShortQimao",
+      "name": "七猫短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ShortHaokan",
+      "name": "好看短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "FanKe",
+      "name": "凡客",
+      "type": 3,
+      "api": "csp_FanKe",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
     }
   ],
   "lives": [

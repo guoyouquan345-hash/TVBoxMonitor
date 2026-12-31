@@ -10,6 +10,7 @@ from datetime import date
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
 from .http_text import valid_url, Restricted
+from .verified_plugins import verified
 from .probes import probe_hls, probe_live, probe_vod
 
 KINDS = {"vod": "api", "live": "url", "hls": "url"}
@@ -126,9 +127,12 @@ def read_feed(pair, fetch):
 
 def catalog(config):
     result = {k: {} for k in KINDS}
+    verified(config)
     for item in config["sites"]:
+        if item.get("type") == 3:
+            continue
         if item.get("type") != 1:
-            raise ValueError("仅支持原生点播")
+            raise ValueError("仅支持原生点播及核验清单中的插件")
         if item["api"] in result["vod"]:
             raise ValueError("点播接口重复")
         result["vod"][item["api"]] = item
@@ -184,7 +188,7 @@ def new_entry(kind, url, label, info, items):
 
 def render(current, seed, chosen):
     out = copy.deepcopy(current)
-    out["sites"] = list(chosen["vod"].values())
+    out["sites"] = list(chosen["vod"].values()) + verified(current)
     # Rebuild the local bundle from its original structure, including recovered lines.
     groups = {}
     for bundle in current["lives"] + seed["lives"]:

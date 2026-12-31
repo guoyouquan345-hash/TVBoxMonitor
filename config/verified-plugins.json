@@ -1,0 +1,293 @@
+{
+  "DOCJS": {
+    "file_sha256": "f9ea97668f98e0b634016afddbe30695dca7d80c21c6f45724b656707e24f06c",
+    "entry": {
+      "name": "央视网 · 纪录片与剧集",
+      "type": 3,
+      "key": "DOCJS",
+      "api": "https://cdn.jsdmirror.com/gh/guoyouquan345-hash/TVBoxMonitor@a7a6e92962ddd948c094d0533fc82cd3a6d235c0/checks/cctv.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "1aaf2b1b0f996fc83ee4ae96a31cdc8ae6fdcf930b107d03c114b855d2d633c7",
+    "frames": 360,
+    "duration_ms": 21187,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294092"
+  },
+  "CNTV": {
+    "file_sha256": "ecd497ec1f3314b2bd9267ce74d1c3ca8eadde971d67fe69648d3b85868f9418",
+    "ext_sha256": "",
+    "entry": {
+      "key": "CNTV",
+      "name": "央视 · 栏目精选",
+      "type": 3,
+      "api": "csp_CntvSpider",
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "be7c6dc8af8cd2d5c020ecc0e117bcc621d6fcb9f4e5c2ae37d899efbac762ab",
+    "frames": 359,
+    "duration_ms": 18284,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006667963/job/164125964054"
+  },
+  "CCTV9": {
+    "file_sha256": "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f",
+    "ext_sha256": "81bee72fdece556fd98fbff173178949b08a82f2d82209d979d6c3fa7dec6da0",
+    "entry": {
+      "key": "CCTV9",
+      "name": "央视 · 按频道回看",
+      "type": 3,
+      "api": "csp_CCTV",
+      "jar": "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/HCCX.jar",
+      "ext": "https://raw.githubusercontent.com/liu673cn/box/main/libs/hccx/央视大全.json",
+      "searchable": 0,
+      "filterable": 0,
+      "quickSearch": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "c65fa535870878ffe458dc87ab271b368fb6dc0c3805a91bef57e87211bf3e6e",
+    "frames": 359,
+    "duration_ms": 20749,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006667963/job/164125964345"
+  },
+  "COLUMNS": {
+    "file_sha256": "d9fa0e5086fe6904cdc2243748acb1633f1b68793efb93ea3c60bb932cc210a0",
+    "ext_sha256": "",
+    "entry": {
+      "name": "央视 · 机智过人",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/央视影视.py",
+      "categories": [
+        "机智过人第三季"
+      ],
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "key": "COLUMNS"
+    },
+    "client": "5.1.6",
+    "site_sha256": "393ac24364d368126f05be127aa28c4903a41a355ee103a8ebc65dd8b03a0b1f",
+    "frames": 358,
+    "duration_ms": 19599,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294043"
+  },
+  "ShortHema": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "ShortHema",
+      "name": "河马短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "b7b2c11c00eaa1c8397ba3e23672ad5358bc18d3ad246153ae065eda3dd8dfe6",
+    "frames": 362,
+    "duration_ms": 19371,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294092"
+  },
+  "Hxq": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "Hxq",
+      "name": "韩小圈",
+      "type": 3,
+      "api": "csp_Hxq",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "7523f9d4fe8b80072ead428a82773a723ed9075ad6eaf1a9ac91960c2b0045be",
+    "frames": 381,
+    "duration_ms": 21275,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125293625"
+  },
+  "Bdjmcc": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "Bdjmcc",
+      "name": "北斗",
+      "type": 3,
+      "api": "csp_Bdjmcc",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "0acd815d55a5f5eaca6258acf29c26c80559e480bc4911fdc76d0051cad8faca",
+    "frames": 358,
+    "duration_ms": 21724,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294043"
+  },
+  "HuaYi": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "HuaYi",
+      "name": "华谊",
+      "type": 3,
+      "api": "csp_HuaYi",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "42e7d7c7f319feb4a7ccf69faed35144332a815324b8416766482fc4fa574c78",
+    "frames": 359,
+    "duration_ms": 19772,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294156"
+  },
+  "Ikanbot": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "Ikanbot",
+      "name": "爱看机器人",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "2c92fc35332efd6d7432dd6cfac6d33e537ab7b03dbb235cbb782e499df69676",
+    "frames": 355,
+    "duration_ms": 28847,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294092"
+  },
+  "ShortWeiguan": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "ShortWeiguan",
+      "name": "围观短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "a438ab8ea45ff34d9342ea234f09758859b561f8af24b024955a2ab802434de6",
+    "frames": 381,
+    "duration_ms": 18322,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125293625"
+  },
+  "Dmbs": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "Dmbs",
+      "name": "动漫巴士",
+      "type": 3,
+      "api": "csp_Dmbs",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "b93c83a5e3a4c68dd14e205332ad436454fa633f20edd420ab21b5ba4f6ea8f3",
+    "frames": 357,
+    "duration_ms": 18565,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294156"
+  },
+  "Duboku": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "Duboku",
+      "name": "独播",
+      "type": 3,
+      "api": "csp_Duboku",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "64ca85651032c04ee377d30cf571a95037d41e560aa292d23b3dd31cda29087b",
+    "frames": 364,
+    "duration_ms": 18548,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294043"
+  },
+  "ShortQimao": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "ShortQimao",
+      "name": "七猫短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "ca6c5e3641a07b406596950ce5742cf26329386e6e9f47bbe4bb005d90ccfff5",
+    "frames": 360,
+    "duration_ms": 21373,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294156"
+  },
+  "ShortHaokan": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "ShortHaokan",
+      "name": "好看短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "genre": "shortdrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "c5675671b29d9ce040f25ed27177bb56354ea7cd59653e5e3fd7684e08a3211d",
+    "frames": 364,
+    "duration_ms": 19454,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125294092"
+  },
+  "FanKe": {
+    "file_sha256": "020cae11089f5c35b53dabb854b6a0446061c2770ecee547985abd59907b989e",
+    "ext_sha256": "",
+    "entry": {
+      "key": "FanKe",
+      "name": "凡客",
+      "type": 3,
+      "api": "csp_FanKe",
+      "jar": "https://8815.kstore.vip/tvbox/lmw.jar;md5;0ea7427aa483d4814b22482fbe98333c",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    "client": "5.1.6",
+    "site_sha256": "976afa21a20d9e32ceae23653dc3c2105c655589c13ec7a876b4424c64e8e5f4",
+    "frames": 361,
+    "duration_ms": 20078,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125293625"
+  }
+}

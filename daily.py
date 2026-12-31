@@ -7,13 +7,14 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from core.http_text import fetch
-from core.subscription import refresh
+from core.subscription import refresh, streak
+from core.verified_plugins import maintain
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "output"
 STATE = OUT / "jx-state.json"
 PUBLIC = ROOT / "jx.json"
-NAMES = {"vod": "点播接口", "live": "外部直播列表", "hls": "内置直播线路"}
+NAMES = {"vod": "原生点播接口", "live": "外部直播列表", "hls": "内置直播线路"}
 
 
 def read(path):
@@ -39,6 +40,8 @@ def report(summary):
         for key, text in (("added", "新增"), ("removed", "移除"), ("failed", "本次未通过"), ("uncertain", "限流、地区限制或两轮结果不一致，暂时保留")):
             if r[key]:
                 notes.append(f"- {label}{text}　" + "、".join(r[key]))
+    if summary.get("plugin_status"):
+        notes.append("- 5.1.6 插件文件校验（本轮未实播）　" + "、".join(summary["plugin_status"]))
     feeds = [f + (" ✓" if ok else " 未读取") for f, ok in summary["feeds"].items()]
     return "\n".join(rows + [""] + notes + ["", "候选清单　" + " · ".join(feeds), "",
         "外部直播列表按入口计数，内置频道同台多条线路分别计数。只验证接口和清单，未在嘉兴移动实播。", ""])
@@ -62,6 +65,9 @@ def run(write=False, deep=False):
     monday = today.fromordinal(today.toordinal() - today.weekday()).isoformat()
     deep = deep or old.get("last_deep", "") < monday
     updated, state, result = refresh(current, seed, policy, old, today, fetch, deep=deep)
+    state["plugin_streaks"], result["plugin_status"] = maintain(
+        updated, today, old.get("plugin_streaks", {}), streak, deep=deep)
+    result["changed"] = updated != current
     state["last_deep"] = today.isoformat() if deep else old["last_deep"]
     if old.get("follow_up", "") > today.isoformat():
         state.setdefault("follow_up", old["follow_up"])

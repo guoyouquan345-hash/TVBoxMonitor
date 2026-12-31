@@ -1,0 +1,490 @@
+{
+ "G040": {
+  "filterable": 1
+ },
+ "G041": {
+  "filterable": 1,
+  "changeable": 1
+ },
+ "G042": {
+  "filterable": 1
+ },
+ "G043": {
+  "genre": "shortdrama"
+ },
+ "G044": {
+  "filterable": 1
+ },
+ "G046": {
+  "filterable": 1,
+  "changeable": 1,
+  "playerType": 2
+ },
+ "G047": {
+  "filterable": 1
+ },
+ "G048": {
+  "filterable": 1,
+  "changeable": 1
+ },
+ "G051": {
+  "filterable": 1,
+  "changeable": 1
+ },
+ "G054": {
+  "filterable": 1,
+  "changeable": 1
+ },
+ "G058": {
+  "filterable": 1
+ },
+ "G061": {
+  "filterable": 1,
+  "changeable": 1,
+  "timeout": 60
+ },
+ "G062": {
+  "filterable": 1,
+  "changeable": 1,
+  "timeout": 60
+ },
+ "G065": {
+  "filterable": 0,
+  "changeable": 0
+ },
+ "G066": {
+  "filterable": 1,
+  "changeable": 1
+ },
+ "G067": {
+  "filterable": 0,
+  "changeable": 0
+ },
+ "G068": {
+  "filterable": 0,
+  "changeable": 0
+ },
+ "G069": {
+  "filterable": 0,
+  "changeable": 0
+ },
+ "G070": {
+  "filterable": 0,
+  "changeable": 0
+ },
+ "G071": {
+  "changeable": 0
+ },
+ "G072": {
+  "filterable": 0,
+  "changeable": 0,
+  "timeout": 60
+ },
+ "G073": {
+  "filterable": 0
+ },
+ "G077": {
+  "playerType": 2
+ },
+ "G080": {
+  "filterable": 0,
+  "changeable": 1
+ },
+ "G085": {
+  "filterable": 0
+ },
+ "G086": {
+  "filterable": 1,
+  "changeable": 1,
+  "playerType": 2
+ },
+ "G089": {
+  "filterable": 0
+ },
+ "G091": {
+  "changeable": 0
+ },
+ "G111": {
+  "filterable": 1
+ },
+ "G112": {
+  "changeable": 1
+ },
+ "G113": {
+  "changeable": 1,
+  "playerType": 1,
+  "timeout": 15
+ },
+ "G114": {
+  "filterable": 1
+ },
+ "G116": {
+  "filterable": 1
+ },
+ "G117": {
+  "changeable": 1
+ },
+ "G118": {
+  "filterable": 1
+ },
+ "G119": {
+  "filterable": 1
+ },
+ "G120": {
+  "filterable": 1
+ },
+ "G121": {
+  "filterable": 1
+ },
+ "G122": {
+  "filterable": 1
+ },
+ "G123": {
+  "filterable": 1
+ },
+ "G124": {
+  "filterable": 1
+ },
+ "G125": {
+  "filterable": 1
+ },
+ "G126": {
+  "filterable": 1
+ },
+ "G127": {
+  "filterable": 1
+ },
+ "G128": {
+  "filterable": 1
+ },
+ "G129": {
+  "filterable": 1
+ },
+ "G131": {
+  "filterable": 1
+ },
+ "G132": {
+  "filterable": 1
+ },
+ "G133": {
+  "filterable": 1
+ },
+ "G135": {
+  "filterable": 1
+ },
+ "G137": {
+  "filterable": 0,
+  "timeout": 60,
+  "style": {
+   "type": "list"
+  }
+ },
+ "G138": {
+  "timeout": 60,
+  "style": {
+   "type": "list"
+  }
+ },
+ "G139": {
+  "style": {
+   "type": "list"
+  }
+ },
+ "G140": {
+  "filterable": 0
+ },
+ "G142": {
+  "filterable": 1
+ },
+ "G146": {
+  "filterable": 0
+ },
+ "G147": {
+  "filterable": 1
+ },
+ "G148": {
+  "filterable": 1
+ },
+ "G150": {
+  "filterable": 1
+ },
+ "G151": {
+  "filterable": 1
+ },
+ "G152": {
+  "filterable": 1
+ },
+ "G153": {
+  "filterable": 1
+ },
+ "G157": {
+  "filterable": 1
+ },
+ "G158": {
+  "changeable": 0,
+  "style": {
+   "type": "rect",
+   "ratio": 1.597
+  }
+ },
+ "G159": {
+  "filterable": 1
+ },
+ "G160": {
+  "filterable": 1
+ },
+ "G161": {
+  "filterable": 1
+ },
+ "G162": {
+  "filterable": 1
+ },
+ "G163": {
+  "filterable": 1
+ },
+ "G164": {
+  "filterable": 1
+ },
+ "G165": {
+  "filterable": 1
+ },
+ "G166": {
+  "filterable": 1
+ },
+ "G167": {
+  "filterable": 1
+ },
+ "G168": {
+  "filterable": 1
+ },
+ "G169": {
+  "filterable": 1
+ },
+ "G170": {
+  "filterable": 0
+ },
+ "G171": {
+  "filterable": 1
+ },
+ "G172": {
+  "filterable": 1
+ },
+ "G173": {
+  "filterable": 1
+ },
+ "G174": {
+  "filterable": 0
+ },
+ "G175": {
+  "filterable": 1,
+  "changeable": 0
+ },
+ "G176": {
+  "filterable": 1,
+  "changeable": 0
+ },
+ "G177": {
+  "changeable": 1
+ },
+ "G178": {
+  "filterable": 1
+ },
+ "G179": {
+  "filterable": 1
+ },
+ "G180": {
+  "changeable": 1
+ },
+ "G181": {
+  "changeable": 1
+ },
+ "G182": {
+  "changeable": 1,
+  "timeout": 15
+ },
+ "G183": {
+  "filterable": 1
+ },
+ "G184": {
+  "filterable": 1
+ },
+ "G185": {
+  "changeable": 1
+ },
+ "G186": {
+  "changeable": 1,
+  "playerType": 2,
+  "timeout": 15
+ },
+ "G187": {
+  "filterable": 1
+ },
+ "G188": {
+  "filterable": 1
+ },
+ "G189": {
+  "filterable": 0
+ },
+ "G190": {
+  "filterable": 1
+ },
+ "G191": {
+  "changeable": 1
+ },
+ "G192": {
+  "changeable": 1
+ },
+ "G194": {
+  "filterable": 1
+ },
+ "G195": {
+  "filterable": 1
+ },
+ "G196": {
+  "filterable": 1
+ },
+ "G197": {
+  "filterable": 1
+ },
+ "G198": {
+  "changeable": 0,
+  "style": {
+   "type": "rect",
+   "ratio": 1.597
+  }
+ },
+ "G199": {
+  "playerType": 2
+ },
+ "G201": {
+  "filterable": 1
+ },
+ "G202": {
+  "filterable": 1
+ },
+ "G203": {
+  "filterable": 1
+ },
+ "G204": {
+  "filterable": 1
+ },
+ "G205": {
+  "filterable": 1
+ },
+ "G206": {
+  "filterable": 1
+ },
+ "G207": {
+  "filterable": 1
+ },
+ "G208": {
+  "filterable": 1
+ },
+ "G209": {
+  "filterable": 1
+ },
+ "G210": {
+  "changeable": 1,
+  "playerType": 2
+ },
+ "G212": {
+  "filterable": 1
+ },
+ "G213": {
+  "filterable": 1
+ },
+ "G214": {
+  "filterable": 1
+ },
+ "G215": {
+  "filterable": 1
+ },
+ "G216": {
+  "filterable": 1
+ },
+ "G217": {
+  "filterable": 0
+ },
+ "G218": {
+  "filterable": 1
+ },
+ "G219": {
+  "filterable": 1
+ },
+ "G220": {
+  "filterable": 1
+ },
+ "G221": {
+  "filterable": 1
+ },
+ "G222": {
+  "filterable": 1
+ },
+ "G223": {
+  "filterable": 1
+ },
+ "G224": {
+  "filterable": 1
+ },
+ "G225": {
+  "filterable": 1
+ },
+ "G226": {
+  "changeable": 1,
+  "playerType": 2
+ },
+ "G227": {
+  "changeable": 1
+ },
+ "G228": {
+  "filterable": 1
+ },
+ "G230": {
+  "filterable": 1
+ },
+ "G231": {
+  "filterable": 1
+ },
+ "G232": {
+  "filterable": 1
+ },
+ "G233": {
+  "filterable": 1
+ },
+ "G234": {
+  "filterable": 1
+ },
+ "G235": {
+  "filterable": 1
+ },
+ "G236": {
+  "changeable": 0
+ },
+ "G237": {
+  "changeable": 1
+ },
+ "G238": {
+  "filterable": 1
+ },
+ "G239": {
+  "filterable": 1
+ },
+ "G240": {
+  "changeable": 1
+ },
+ "G241": {
+  "filterable": 1
+ },
+ "G242": {
+  "filterable": 1
+ },
+ "G243": {
+  "filterable": 1
+ },
+ "G244": {
+  "filterable": 1
+ },
+ "G245": {
+  "filterable": 1
+ }
+}

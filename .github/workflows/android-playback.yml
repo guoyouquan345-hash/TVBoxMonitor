@@ -9,8 +9,14 @@ concurrency:
   cancel-in-progress: false
 jobs:
   player:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    env:
+      GROUP: ${{ matrix.group }}
     runs-on: ubuntu-latest
-    timeout-minutes: 13
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -78,6 +84,6 @@ jobs:
           adb shell dumpsys package com.fongmi.android.tv | grep -E 'versionCode=|versionName='
       - name: Verify through the TV user interface
         run: |
-          python3 -u checks/published.py
+          python3 -u checks/batch.py
       - if: always()
         run: adb emu kill || true

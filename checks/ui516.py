@@ -1,28 +1,29 @@
 """UI test of the 32-bit TV client. Do not import any third-party script on the host."""
-import hashlib
+import os
+import urllib.parse
+import urllib.request
 import json
 import re
 import subprocess
 import time
-import urllib.parse
-import urllib.request
 import xml.etree.ElementTree as ET
-from functools import partial
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 
 APP = "com.fongmi.android.tv"
-ROOT = "http://127.0.0.1:8763/"
-FRONT = "https://7337.kstore.vip/xw/py/" + urllib.parse.quote("央库云.py")
-DIGEST = "4b36db867c2c548218ec6e105bfec3474350e0a7ac1e21affce715443a4fc554"
+ROOT = "http://10.0.2.2:8763/"
 PAGES = {}
 RECEIVED = set()
 
 
 class Handler(BaseHTTPRequestHandler):
+    def do_HEAD(self):
+        return self.do_GET()
+
     def do_GET(self):
         key = self.path.split('?')[0].lstrip('/')
         if key not in PAGES:
+            print('other GET', key[:45])
             self.send_error(404)
             return
         RECEIVED.add(key)
@@ -115,17 +116,31 @@ def load(address):
         return None
     print('inputs', [(n['id'],n['bounds'],n['focused']) for n in rows if 'EditText' in n['class']])
     box=next((n for n in rows if 'EditText' in n['class'] and n['id'] in ('url','address','api')),box)
-    tap(box)
-    shell('input','text',address)
+    adb('forward','tcp:11978','tcp:9978')
+    data=urllib.parse.urlencode(dict(do='setting',text=address,name='')).encode()
+    try:
+        with urllib.request.urlopen('http://127.0.0.1:11978/action',data,timeout=4) as r:print(' remote form',r.status)
+        time.sleep(1)
+    except OSError as e:
+        print('remote form unavailable',type(e).__name__)
+    form=ui('REMOTE')
+    print('field check',[(n['id'],n['caption'][:70]) for n in form if 'EditText' in n['class']])
+    if not RECEIVED and not any(address in n['caption'] for n in form):
+        tap(box)
+        time.sleep(.6)
+        shell('input','keyevent','KEYCODE_MOVE_END')
+        shell('input','keyevent','--longpress','KEYCODE_DEL')
+        shell('input','text',address)
     if 'mInputShown=true' in shell('dumpsys','input_method'):
         key(4)
     form = ui('FORM')
-    print('fields',[(n['id'],n['caption']==address) for n in form if 'EditText' in n['class']])
+    print('fields',[(n['id'],n['caption']==address,n['caption'][:75]) for n in form if 'EditText' in n['class']])
     confirm = find(form,ids=['positive'],texts=['确定','OK','Ok','Confirm','確定','Done','Save','Apply'])
-    if confirm:
+    if RECEIVED:pass
+    elif confirm:
         tap(confirm)
         time.sleep(.8)
-        if not RECEIVED: key(23)
+        if not RECEIVED and find(ui('ACTION'),ids=['positive']): key(23)
     else:
         key(66)
     time.sleep(7)
@@ -134,7 +149,10 @@ def load(address):
         key(4)
         time.sleep(4)
         rows = ui('BACK')
-    if not RECEIVED: return None
+    if not RECEIVED:
+        logs=shell('logcat','-d','-t','1800','-v','brief')
+        print('reason', ' '.join(l[:130] for l in logs.splitlines() if '8763' in l or 'Exception:' in l)[-700:])
+        return None
     return rows
 
 
@@ -143,7 +161,9 @@ def choose(rows,site):
     for i in range(3):
         target = item()
         if target: break
-        tab = find(rows,texts=['纪录片','机智过人第三季','CCTV-9纪录','CCTV-9 纪录','CCTV-9','电影','院线电影','故事片','Movies'])
+        if site['key'] not in ('CNTV','CCTV9','DOCPY','COLUMNS','DOCJS') and any(n['id']=='name' for n in rows):
+            break
+        tab = find(rows,texts=['纪录片','机智过人第三季','CCTV-9纪录','CCTV-9 纪录','CCTV-9','电影','院线电影','故事片','Movies','推荐','热门','电视剧','国产剧','短剧','全部','热播','剧集','国产动漫'])
         if tab:
             tap(tab)
             if i==1:key(23)
@@ -154,7 +174,7 @@ def choose(rows,site):
     target=item()
     if not target:
         target=next((n for n in rows if n['id'] in ('name','title') and n['caption'] and n['caption'] not in ('OKTV',site['key']) and
-                     not re.search('演唱|歌曲|MV|音乐|歌舞|艺术|直播|电影频道|CCTV',n['caption'])),None)
+                     not re.search('演唱|歌曲|MV|音乐|歌舞|艺术|直播|电影频道|CCTV|写真|福利|情色|伦理|写真|成人|私密',n['caption'])),None)
     if not target:
         print('No eligible programme')
         return False
@@ -175,7 +195,10 @@ def run():
     server=ThreadingHTTPServer(('127.0.0.1',8763),Handler)
     Thread(target=server.serve_forever,daemon=True).start()
     adb('reverse','tcp:8763','tcp:8763')
-    for site in fixture(PAGES,ROOT):
+    from extended import additional
+    group=os.environ.get('GROUP','base')
+    source=fixture(PAGES,ROOT) if group=='base' else additional(PAGES,ROOT,int(group))
+    for site in source:
         RECEIVED.clear()
         print('TEST',site['key'])
         shell('am','force-stop',APP)
@@ -183,7 +206,9 @@ def run():
         for name in ('READ_EXTERNAL_STORAGE','WRITE_EXTERNAL_STORAGE'):
             shell('pm','grant',APP,'android.permission.'+name)
         shell('logcat','-c')
-        config=site['key']+'.json'
+        if site['key']=='DOCJS':
+            print('probe',shell("""printf 'GET /ping HTTP/1.0\\r\\n\\r\\n' | toybox nc -w 3 10.0.2.2 8763 |head -1"""))
+        config=site['key'].lower()+'.json'
         PAGES[config]=json.dumps(dict(sites=[site],lives=[],parses=[]),ensure_ascii=False).encode()
         try:
             rows=load(ROOT+config)
@@ -191,7 +216,7 @@ def run():
                 print('NO IMPORT')
                 raise RuntimeError('no import')
             selected=choose(rows, site)
-            frames=observe(shell,ui)
+            frames=observe(shell,ui) if selected else False
             print('RESULT',site['key'], 'selected',selected,'frames',frames)
         except (ValueError,subprocess.TimeoutExpired) as e:
             print('ERROR',type(e).__name__)

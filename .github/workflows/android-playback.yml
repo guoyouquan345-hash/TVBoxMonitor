@@ -27,11 +27,45 @@ jobs:
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
           image='system-images;android-30;google_apis;x86_64'
           sdkmanager --install "emulator" "platform-tools" "$image" > "$RUNNER_TEMP/setup.log" || { tail -c 700 "$RUNNER_TEMP/setup.log"; exit 1; }
-          avdmanager create avd --name ok516 --package "$image" --device pixel --force <<< no
-          emulator @ok516 -no-window -no-snapshot -no-audio -no-boot-anim -no-metrics -gpu swiftshader_indirect -camera-back none -camera-front none -cores 2 -memory 3072 > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avd"
+          mkdir -p "$ANDROID_AVD_HOME/ok516.avd"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/ok516.avd\ntarget=android-30\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/ok516.ini"
+          cat > "$ANDROID_AVD_HOME/ok516.avd/config.ini" <<'EOF'
+          AvdId = ok516
+          avd.ini.displayname = ok516
+          avd.ini.encoding = UTF-8
+          abi.type = x86_64
+          hw.cpu.arch = x86_64
+          hw.cpu.ncore = 2
+          hw.lcd.width = 540
+          hw.lcd.height = 960
+          hw.lcd.density = 160
+          hw.mainKeys = yes
+          hw.dPad = yes
+          hw.gpu.enabled = yes
+          hw.gpu.mode = swiftshader
+          hw.ramSize = 3072
+          hw.keyboard = yes
+          hw.camera.back = none
+          hw.camera.front = none
+          disk.dataPartition.size = 4294967296
+          image.sysdir.1 = system-images/android-30/google_apis/x86_64/
+          tag.id = google_apis
+          tag.display = Google APIs
+          PlayStore.enabled = false
+          showDeviceFrame = no
+          EOF
+          emulator -list-avds | grep ok516
+          emulator @ok516 -no-window -no-snapshot -no-audio -no-boot-anim -no-metrics -gpu swiftshader -feature -Vulkan -camera-back none -camera-front none -cores 2 -memory 3072 > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          device=$!
           curl -sSfL --max-time 120 -o "$RUNNER_TEMP/ok.apk" 'https://github.com/taofuli8/ok-tvbox/releases/download/v5.1.6/OK-TV-5.1.6-arm32.apk'
           echo "f61b88eefa6dd34bb2ef13bab593af35e2af33d220c2f6b6deb9d08d285ee9ab  $RUNNER_TEMP/ok.apk" | sha256sum -c -
-          timeout 210 bash -c 'adb wait-for-device; until [[ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r")" == "1" ]]; do sleep 3; done' || { tail -20 "$RUNNER_TEMP/emulator.log"; exit 1; }
+          for n in {1..65}; do
+            kill -0 "$device" || { tail -30 "$RUNNER_TEMP/emulator.log"; exit 1; }
+            if [[ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r")" == "1" ]]; then break; fi
+            sleep 3
+          done
+          test "$n" -lt 65 || { tail -30 "$RUNNER_TEMP/emulator.log"; exit 1; }
           adb shell getprop ro.product.cpu.abilist | grep armeabi-v7a
           adb shell wm size 540x960
           adb shell wm density 160

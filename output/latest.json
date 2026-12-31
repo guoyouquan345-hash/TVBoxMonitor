@@ -1,0 +1,1 @@
+{"sites": [{"key": "tvboxmonitor-self-test", "name": "SELF-TEST ONLY", "type": 0, "api": "https://example.invalid/api", "备注": "仅用于验证生成流程，不是可播放视频源"}]}

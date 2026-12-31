@@ -1,0 +1,2 @@
+﻿checked_at,id,name,status,score,latency_ms,dependency_ok,dependency_total,consecutive_failures,error
+2026-12-31T14:51:02.947727+08:00,self-test-fixture,本地自测样例（不可播放）,PASS,90,1.3,0,0,0,

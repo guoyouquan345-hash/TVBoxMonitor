@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-31T14:51:02.947727+08:00",
+  "updated_latest": true,
+  "selected_source": "self-test-fixture",
+  "results": [
+    {
+      "id": "self-test-fixture",
+      "name": "本地自测样例（不可播放）",
+      "url": "http://127.0.0.1:33467/fixture.json",
+      "authorized": true,
+      "enabled": true,
+      "status": "PASS",
+      "score": 90,
+      "latency_ms": 1.3,
+      "http_status": 200,
+      "config_bytes": 189,
+      "counts": {
+        "sites": 1
+      },
+      "dependency_total": 0,
+      "dependency_ok": 0,
+      "error": "",
+      "message": "结构检查通过（不代表实际播放可用）",
+      "consecutive_failures": 0,
+      "quarantined": false
+    }
+  ]
+}

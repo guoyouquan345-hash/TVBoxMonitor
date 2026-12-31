@@ -165,7 +165,7 @@ def choose(rows,site):
         if site['key'] not in ('CNTV','CCTV9','DOCPY','COLUMNS','DOCJS') and any(n['id']=='name' for n in rows):
             break
         tab = find(rows,texts=['纪录片','机智过人第三季','CCTV-9纪录','CCTV-9 纪录','CCTV-9','电影','院线电影','故事片','Movies','推荐','热门','电视剧','国产剧','短剧','全部','热播','剧集','国产动漫'])
-        if not tab:tab=find(rows,texts=['国漫','男频','都市','日漫','古装','动漫','预告','频道','喜剧'])
+        if not tab:tab=find(rows,texts=['今日说法','新闻联播','CCTV-1综合','国漫','男频','都市','日漫','古装','动漫','预告','频道','喜剧','动画','电影频道'])
         if not tab:
             if i:break
         else:
@@ -174,6 +174,14 @@ def choose(rows,site):
         time.sleep(4)
         rows=ui('CATALOGUE')
         if any(n['id']=='name' for n in rows): break
+        if site['key']=='CCTV9':
+            col=next((n for n in rows if re.search('今日说法|新闻联播|焦点访谈|自然传奇|动物世界',n['caption'])),None)
+            if col:
+                tap(col)
+                key(23)
+                time.sleep(3)
+                rows=ui('COLUMN')
+                break
     target=item()
     if not target:
         target=next((n for n in rows if n['id'] in ('name','title') and n['caption'] and n['caption'] not in ('OKTV',site['key'],'纪录片','机智过人第三季','国漫','都市','男频','Home') and
@@ -198,9 +206,9 @@ def run():
     server=ThreadingHTTPServer(('127.0.0.1',8763),Handler)
     Thread(target=server.serve_forever,daemon=True).start()
     adb('reverse','tcp:8763','tcp:8763')
-    from remote import targets
+    from more import other
     group=os.environ.get('GROUP','base')
-    source=fixture(PAGES,ROOT) if group=='base' else targets(int(group))
+    source=fixture(PAGES,ROOT) if group=='base' else other(int(group))
     for site in source:
         RECEIVED.clear()
         print('TEST',site['key'])

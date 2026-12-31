@@ -5,14 +5,14 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: tvbox-test-516-sample
+  group: tvbox-test-516-more
   cancel-in-progress: false
 jobs:
   player:
     strategy:
       fail-fast: false
       matrix:
-        group: [0, 1, 2, 3]
+        group: [0, 1, 2]
     env:
       GROUP: ${{ matrix.group }}
     runs-on: ubuntu-latest

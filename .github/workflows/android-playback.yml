@@ -5,10 +5,16 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: tvbox-test-516
+  group: tvbox-test-516-sample
   cancel-in-progress: false
 jobs:
   player:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    env:
+      GROUP: ${{ matrix.group }}
     runs-on: ubuntu-latest
     timeout-minutes: 13
     steps:

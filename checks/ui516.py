@@ -84,7 +84,7 @@ def find(rows, ids=(), texts=()):
 
 def open_home():
     shell('am', 'start', '-n', APP+'/.ui.activity.HomeActivity')
-    time.sleep(5)
+    time.sleep(3)
     for _ in range(5):
         rows = ui("HOME")
         node = find(rows, texts=['允许','同意','稍后','取消','暂不更新','下次再说','确定','ALLOW','Allow','Cancel','Later','OK','暫不更新'])
@@ -97,12 +97,13 @@ def open_home():
 def load(address):
     rows = open_home()
     setting = find(rows, texts=['设置','設定','Settings','Setting','設置'])
-    if not setting: return None
+    if not setting:
+        time.sleep(4)
+        setting=find(ui('HOME2'),texts=['Setting','设置'])
+        if not setting: return None
     tap(setting)
+    key(23)
     rows = ui('SETTINGS')
-    if find(rows,texts=['Setting','设置']) and not find(rows,ids=['vod']):
-        key(23)
-        rows = ui('SETTINGS2')
     entry = find(rows, ids=['vod'],texts=['点播','Vod','VOD','On Demand','點播'])
     if not entry:return None
     tap(entry)
@@ -133,7 +134,7 @@ def load(address):
         shell('input','text',address)
     if 'mInputShown=true' in shell('dumpsys','input_method'):
         key(4)
-    form = ui('FORM')
+    if not any(address in n['caption'] for n in form): form = ui('FORM')
     print('fields',[(n['id'],n['caption']==address,n['caption'][:75]) for n in form if 'EditText' in n['class']])
     confirm = find(form,ids=['positive'],texts=['确定','OK','Ok','Confirm','確定','Done','Save','Apply'])
     if RECEIVED:pass
@@ -143,11 +144,11 @@ def load(address):
         if not RECEIVED and find(ui('ACTION'),ids=['positive']): key(23)
     else:
         key(66)
-    time.sleep(7)
+    time.sleep(3)
     rows = ui('AFTER')
     if find(rows,ids=['vod'],texts=['点播','Vod','VOD','On Demand','點播']):
         key(4)
-        time.sleep(4)
+        time.sleep(3)
         rows = ui('BACK')
     if not RECEIVED:
         logs=shell('logcat','-d','-t','1800','-v','brief')
@@ -180,7 +181,7 @@ def choose(rows,site):
         return False
     print('SELECT',target['caption'][:48])
     tap(target)
-    time.sleep(6)
+    time.sleep(1)
     rows=ui('DETAIL')
     if 'HomeActivity' in shell('dumpsys','activity','top').split('ACTIVITY ')[-1][:100] or find(rows,texts=['Setting','设置']):
         key(23)
@@ -217,6 +218,10 @@ def run():
                 raise RuntimeError('no import')
             selected=choose(rows, site)
             frames=observe(shell,ui) if selected else False
+            if not selected:
+                log=shell('logcat','-d','-t','900','-v','brief')
+                print('diagnostics',' '.join(re.sub(r'https?://\S+','[url]',l.strip())[:120] for l in log.splitlines()
+                    if ('Exception:' in l or 'Error:' in l) and 'Wifi' not in l)[-450:])
             print('RESULT',site['key'], 'selected',selected,'frames',frames)
         except (ValueError,subprocess.TimeoutExpired) as e:
             print('ERROR',type(e).__name__)

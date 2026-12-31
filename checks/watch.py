@@ -1,14 +1,32 @@
 """Only collect playback counters from the isolated emulator, no media artifacts."""
 import re
+import struct
+import subprocess
 import shlex
 import time
 
 
+def estimate():
+    """Sample visual changes in memory within a small grid. Persist only counts."""
+    raw=subprocess.run(['adb','exec-out','screencap'],capture_output=True,timeout=8).stdout
+    if len(raw)<16:return []
+    width,height,fmt=struct.unpack('<III',raw[:12])
+    offset=len(raw)-4*width*height
+    if offset not in (12,16) or fmt not in (1,2):return []
+    return [raw[offset+4*(width*y+x)]
+            for y in range(height//6,2*height//3,12)
+            for x in range(width//6,5*width//6,12)]
+
+
 def observe(shell, ui):
     frames = set()
+    previous=[]
     print("active", ' '.join(l[:140] for l in shell('dumpsys', 'activity', 'activities').splitlines() if 'mResumedActivity' in l))
     for i in range(3):
         time.sleep(4)
+        grid=estimate()
+        if previous:print('motion',sum(abs(a-b)>25 for a,b in zip(previous,grid)),len(grid))
+        previous=grid
         surfaces = [s.strip() for s in shell('dumpsys','SurfaceFlinger','--list').splitlines()
                     if 'SurfaceView' in s and 'fongmi' in s]
         for name in surfaces:

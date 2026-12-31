@@ -1,0 +1,1212 @@
+{
+  "options": {
+    "G043": {
+      "avoid": "e143b453d43d",
+      "question": "神医",
+      "lookup": true
+    },
+    "G081": {
+      "avoid": "6734692e950e",
+      "question": "神医",
+      "lookup": true
+    },
+    "G119": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G137": {
+      "avoid": "a1a5a2395715",
+      "question": "三国",
+      "lookup": true
+    },
+    "G173": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": false
+    },
+    "G191": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G210": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G228": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G062": {
+      "avoid": "46e25555ccb9",
+      "question": "中国",
+      "lookup": true
+    },
+    "G080": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G118": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G136": {
+      "avoid": "49f55d9a3d2c",
+      "question": "三国",
+      "lookup": true
+    },
+    "G154": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G172": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": false
+    },
+    "G190": {
+      "avoid": "eb69f88bf0fb",
+      "question": "神医",
+      "lookup": true
+    },
+    "G209": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": false
+    },
+    "G227": {
+      "avoid": "",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G083": {
+      "avoid": "f9d27b2e953a",
+      "question": "三国",
+      "lookup": true
+    },
+    "G121": {
+      "avoid": "1304421a9237",
+      "question": "神医",
+      "lookup": true
+    },
+    "G157": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G193": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G212": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G231": {
+      "avoid": "37e22bad6910",
+      "question": "三国",
+      "lookup": true
+    },
+    "G045": {
+      "avoid": "a5906fdfe318",
+      "question": "三国",
+      "lookup": true
+    },
+    "G199": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G218": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G071": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G089": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G127": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G145": {
+      "avoid": "a751e2935056",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G163": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G181": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G051": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G076": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G113": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G132": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G150": {
+      "avoid": "",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G168": {
+      "avoid": "d28b58f014cd",
+      "question": "三国",
+      "lookup": true
+    },
+    "G186": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G205": {
+      "avoid": "bc6aa1fe72ec",
+      "question": "三国",
+      "lookup": true
+    },
+    "G223": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G242": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G038": {
+      "avoid": "56b698c4a6c2",
+      "question": "三国",
+      "lookup": true
+    },
+    "G239": {
+      "avoid": "",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G035": {
+      "avoid": "e39ed3cb75b7",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G054": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G073": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G091": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G129": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G147": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G165": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G183": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G202": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G220": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G084": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G122": {
+      "avoid": "",
+      "question": "神医",
+      "lookup": true
+    },
+    "G140": {
+      "avoid": "d966e8ae51f8",
+      "question": "三国",
+      "lookup": false
+    },
+    "G158": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G194": {
+      "avoid": "cadea1140343",
+      "question": "三国",
+      "lookup": true
+    },
+    "G213": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G232": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G066": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G077": {
+      "avoid": "ab0b4c2e1224",
+      "question": "三国",
+      "lookup": true
+    },
+    "G133": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G151": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G169": {
+      "avoid": "b07394085b5f",
+      "question": "三国",
+      "lookup": true
+    },
+    "G187": {
+      "avoid": "b0983871f4ed",
+      "question": "三国",
+      "lookup": true
+    },
+    "G224": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G243": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G039": {
+      "avoid": "661bc822bdcd",
+      "question": "三国",
+      "lookup": true
+    },
+    "G058": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G161": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G179": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G197": {
+      "avoid": "",
+      "question": "医生",
+      "lookup": true
+    },
+    "G216": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G235": {
+      "avoid": "",
+      "question": "斗罗",
+      "lookup": true
+    },
+    "G049": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    },
+    "G069": {
+      "avoid": "6c8b5429946c",
+      "question": "三国",
+      "lookup": true
+    },
+    "G125": {
+      "avoid": "21fa9c7650cb",
+      "question": "神医",
+      "lookup": true
+    },
+    "G143": {
+      "avoid": "",
+      "question": "三国",
+      "lookup": true
+    }
+  },
+  "cases": [
+    [
+      [
+        "G043",
+        "",
+        [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
+          "068d474f43272516c94e5df1d3f0495e338285e7b823b92ab6093333a5507db1"
+        ]
+      ],
+      [
+        "G080",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/影探4K.py",
+          "f78b4c10c920b9a80f20068d42cd620167e327ced5a2fd1d32953dfc6eeb270a"
+        ]
+      ],
+      [
+        "G121",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/全能短剧.json",
+          "c3428b79b71f6e7b0bbcd5d96c7591b4276e078305c449efe180c277be341c04"
+        ]
+      ],
+      [
+        "G089",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/酷影聚.py",
+          "8683fe4d4e3e4efbb27b1cf6c2d4fae83e12cfdd1bcef1169291ce8b1a6acb85"
+        ]
+      ],
+      [
+        "G150",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json",
+          "6aad9266921c9da648cbe71f10355829266261b340f13f865c9e646f0027e654"
+        ]
+      ],
+      [
+        "G054",
+        "",
+        [
+          "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
+          "8718ab969c6c7a5d826817f1cf5b155254ee4ff977f4a05623071caf64a8899f"
+        ]
+      ],
+      [
+        "G084",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/白洋影院.py",
+          "06dc3114b4d1513bcd9c7dd5feb8b1315d8b3eec927b89541315afedacfdd996"
+        ]
+      ],
+      [
+        "G133",
+        "csp_Dy1010",
+        [
+          "https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
+          "0424dac6a6d00fd0dc9c6a0fd53bc099371fc2b11212ae14b6e9091bee2f65c4"
+        ]
+      ],
+      [
+        "G179",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/voflix.json",
+          "4c2dfb243ea11edaf096a455cd946b257f7e45c4d5eada6c8f29b610fbf21bb4"
+        ]
+      ]
+    ],
+    [
+      [
+        "G081",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/果果短剧.py",
+          "dd7a65e67a8e2d67e9dcbb0d3fc5454ff4d85cda26de419b7918b100c7ee2be0"
+        ]
+      ],
+      [
+        "G118",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/PTT短剧.json",
+          "18a68a656f7eca40aa01f403c4363d1fe5e1509dd0a090da8645fc51edf51867"
+        ]
+      ],
+      [
+        "G157",
+        "csp_Bdys",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/P4.jar",
+          "cd38d0ee8dd0245df34f768f9e56d483358a662251b15f2adf3511aaa7e602a9"
+        ]
+      ],
+      [
+        "G127",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/白羊短剧.json",
+          "966dd67deb88fa18e89464552478799ea5bd7be0b2e70aeb8dd6b2d2b6ab8b7b"
+        ]
+      ],
+      [
+        "G168",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/非凡资源网.json",
+          "b6774300ec7b1a807cbf86a9ee3806584dc2d9366ea64f508f9216c38e969a8e"
+        ]
+      ],
+      [
+        "G073",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/华视界.py",
+          "7ef17de58f4f75e789a710b38d4dd8b37d57374352aead93941a73090d061e03"
+        ]
+      ],
+      [
+        "G122",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/八戒短剧.json",
+          "3cab535f3d7c6f66ede13d01a9e0ce73906de083566544a023e4300110cc746c"
+        ]
+      ],
+      [
+        "G151",
+        "csp_WebGZ",
+        [
+          "https://cccimg.com/down.php/6bcb3de5f0d7c9b3d4f19cfe9a314ab2.jar",
+          "f317a2b97fd28fb3c3814f2bda631c7e6ff87b6dcbd8286410daac0ee9207357"
+        ]
+      ],
+      [
+        "G197",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/hanjulao.json",
+          "1e224518d256144710483a03c4d03aeac31f8b17d71803687758a6e381f0cc7c"
+        ]
+      ]
+    ],
+    [
+      [
+        "G119",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/一起看短剧.json",
+          "071de73c8c8ba9b8ee1be6539a343191c58708be2cd71ab540d7af99848ca871"
+        ]
+      ],
+      [
+        "G136",
+        "csp_XYQHiker",
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar",
+          "143c93e91cd88bebbad57e8a1ffe23f4acb1904bc9ca3189819e522d1b33f655"
+        ],
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/XYQHiker/剧圈影视.json",
+          "d71163f5c882cdaba811d7d932fa56f1276c02051f87adea293d3c90a5e9cf8f"
+        ]
+      ],
+      [
+        "G193",
+        "csp_Duanju",
+        [
+          "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar",
+          "7c3e0ac413b765f833e9fbb8344a49a3e7f08a754a7cd3783cc4bb769c2f65da"
+        ]
+      ],
+      [
+        "G145",
+        "csp_XYQHiker",
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar",
+          "143c93e91cd88bebbad57e8a1ffe23f4acb1904bc9ca3189819e522d1b33f655"
+        ],
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/XYQHiker/巴士动漫.json",
+          "2793ab67508613e4dab409e978fb1d6807b5150ac79f7a9fce43dfdece65f289"
+        ]
+      ],
+      [
+        "G186",
+        "csp_NanGua",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/fty.jar",
+          "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
+        ]
+      ],
+      [
+        "G091",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/高清点播.py",
+          "cd67be936a11ac864955fb95586448b53cee1052be49cf911e04d73790e1d6d8"
+        ]
+      ],
+      [
+        "G140",
+        "csp_Bili",
+        [
+          "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-3b39d08338d1fd4e.jar",
+          "3b39d08338d1fd4e2e9d6869ed85eca5197d05816300cfb5b5e03d86a972b5a2"
+        ],
+        [
+          "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-4-c6bf54481866c845.json",
+          "c6bf54481866c845df96777fe3ef9d80aab29f4e345fb1caff4830c7df6612d7"
+        ]
+      ],
+      [
+        "G169",
+        "csp_BiliJs",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/vox.jar",
+          "51c888471a9d72c587ff1d7567674f5846e61883f6c4ebd06705978a639f20f4"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/JS/分享合集.json",
+          "97c1bf94253dace31890eca754d76c80a6e44b2f85731dc8100cc07a91b648c4"
+        ]
+      ],
+      [
+        "G216",
+        "csp_CandyMuj_haokongbu",
+        [
+          "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "9cd4cea84b0456468f8f511c176afc3df71bba470715cf1b4a67dabf886ca5b9"
+        ]
+      ]
+    ],
+    [
+      [
+        "G137",
+        "csp_KKPan",
+        [
+          "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
+          "fcb03b8caa1a4cc08bcebfb3feed1863a1c42e645d226e18ace42e9a0b9b6db7"
+        ]
+      ],
+      [
+        "G154",
+        "csp_Feiyu",
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar",
+          "143c93e91cd88bebbad57e8a1ffe23f4acb1904bc9ca3189819e522d1b33f655"
+        ]
+      ],
+      [
+        "G212",
+        "csp_CandyMuj_cokemv",
+        [
+          "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "9cd4cea84b0456468f8f511c176afc3df71bba470715cf1b4a67dabf886ca5b9"
+        ]
+      ],
+      [
+        "G163",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/奇优影视.json",
+          "711345a81272112d17bc1cf1fbf941e29cf8d0fa84d1c0c96ae770bbf14fa8ce"
+        ]
+      ],
+      [
+        "G205",
+        "csp_XYQHiker",
+        [
+          "https://jihulab.com/ymz1231/jar/-/raw/main/ymz.jar",
+          "90583683bd79fe45e9ff161e38441a45e9bb0d7520274b55bb51cf4eb8e70289"
+        ],
+        [
+          "https://jihulab.com/ymz1231/json/-/raw/main/兔小贝2.json",
+          "59fcfa86698833b7099e751dd3d0758252ebcd8ff368da7924aedd299e34b96f"
+        ]
+      ],
+      [
+        "G129",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/老王短剧.json",
+          "8460ba00d4306a2edeb24693471701926ca2196ebfed3e71844e77601da2127e"
+        ]
+      ],
+      [
+        "G158",
+        "csp_Bili",
+        [
+          "https://raw.liucn.cc/box/fty.jar",
+          "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/bilibili.json",
+          "7c4eddab2c22b579dcc6dfb47568f8c4a65ff857527d8067ef11e26b72361668"
+        ]
+      ],
+      [
+        "G187",
+        "csp_XYQHiker",
+        [
+          "https://raw.liucn.cc/box/libs/jar/XYQH.jar",
+          "63344691801bbe14e31247748ef374dbd06f8de92c5e0f322e267c33b579f4d8"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/xyq/VS影院.json",
+          "66957a453ede0077bd60719fb271f35eaa070c08290895e2acba76447f46f594"
+        ]
+      ],
+      [
+        "G235",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json",
+          "155750debcf81eb37544d959d7cb1a6eb8f7998b7e9b8a69b3f5b93009acedfb"
+        ]
+      ]
+    ],
+    [
+      [
+        "G173",
+        "csp_Bili",
+        [
+          "https://jihulab.com/ymz1231/jar/-/raw/main/Bili.jar",
+          "7f309c1cfc08f1517a794c205125b459ff50de0a147fad69393f9c93a7832421"
+        ],
+        [
+          "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
+          "7be1d1a51aabd60e5876bebed145f7a2ecf7b80526ff33f522721d4a9462849c"
+        ]
+      ],
+      [
+        "G172",
+        "csp_Bili",
+        [
+          "https://jihulab.com/ymz1231/jar/-/raw/main/Bili.jar",
+          "7f309c1cfc08f1517a794c205125b459ff50de0a147fad69393f9c93a7832421"
+        ],
+        [
+          "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
+          "70ca9ce49ee9fceb05f93142441e218ef79728894f1ecc3c59db9bc17a0e6ce0"
+        ]
+      ],
+      [
+        "G231",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json",
+          "12c8f5da3f57e0e7c6d16f303d8824cb0b1e6b94114f1481a77c3ac3de12fd1c"
+        ]
+      ],
+      [
+        "G181",
+        "csp_LiteApple",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/fty.jar",
+          "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
+        ]
+      ],
+      [
+        "G223",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/nkvlog.json",
+          "172e57421ce0aaacae704c7fb5557d72352b4ea60a2c8ac3b64c1ddb11561ab1"
+        ]
+      ],
+      [
+        "G147",
+        "csp_Lkdy",
+        [
+          "https://cccimg.com/down.php/6bcb3de5f0d7c9b3d4f19cfe9a314ab2.jar",
+          "f317a2b97fd28fb3c3814f2bda631c7e6ff87b6dcbd8286410daac0ee9207357"
+        ]
+      ],
+      [
+        "G194",
+        "csp_Vidhub2",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Panda.jar",
+          "cd38d0ee8dd0245df34f768f9e56d483358a662251b15f2adf3511aaa7e602a9"
+        ]
+      ],
+      [
+        "G224",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/nkvod.json",
+          "767a306c502994deecb9d3e190d279db501a946846911fbd40b6f8c1937c12f0"
+        ]
+      ],
+      [
+        "G049",
+        "",
+        [
+          "https://pan.vron.cn/down.php/50044f29473ab3d13de5d21fdf224154.py",
+          "42396876108c3aa3af58b3d6af3b54237b7b5d037fcfe17284727c82b02e1bf4"
+        ]
+      ]
+    ],
+    [
+      [
+        "G191",
+        "csp_Wexduanjuvip",
+        [
+          "https://g.3344550.xyz/https://raw.githubusercontent.com/jigedos/1024/master/spider2.jar",
+          "0baaee5d8179afcf1134b623338b5b3ce1c315d9688fade1203f2c37fe062c23"
+        ]
+      ],
+      [
+        "G190",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json",
+          "5ee60a06bf4db2d0204c14d32d9a919c0060c2df3dc1e848df0cc3edfcacb235"
+        ]
+      ],
+      [
+        "G045",
+        "",
+        [
+          "https://githubproxy.cc/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/大师兄.py",
+          "88b051ac12ba1584467b246f7b99bfcc4ee918105284dbf3b720f9f1b6107cbb"
+        ]
+      ],
+      [
+        "G051",
+        "",
+        [
+          "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
+          "5b09d3114008a9b3ecfa0e6bb37aa811637f84c9fd94c6d70e1d9166e820c157"
+        ]
+      ],
+      [
+        "G242",
+        "csp_PipiXia",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/P4.jar",
+          "cd38d0ee8dd0245df34f768f9e56d483358a662251b15f2adf3511aaa7e602a9"
+        ]
+      ],
+      [
+        "G165",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/爱看影视.json",
+          "b23422096a2f2ce656e6a25e057f45331d762531f6a4959313a1777fa3d9b8e5"
+        ]
+      ],
+      [
+        "G213",
+        "csp_CandyMuj_yzzy",
+        [
+          "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "9cd4cea84b0456468f8f511c176afc3df71bba470715cf1b4a67dabf886ca5b9"
+        ]
+      ],
+      [
+        "G243",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/黑狐影视.json",
+          "d23c1ccfe61f355856aefdf1edd42c34745c8f7e9635907fec12af222d1b40ba"
+        ]
+      ],
+      [
+        "G069",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/极速追剧.py",
+          "73d3f8ef2e773590339dee51be1bedf06ba0ae9883b3ea8aa760b30b237a0025"
+        ]
+      ]
+    ],
+    [
+      [
+        "G210",
+        "csp_Kekys",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/fty.jar",
+          "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
+        ]
+      ],
+      [
+        "G209",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/播视童趣.json",
+          "8856622c839fe895c11eba75c5e666749eb8bb3d317d9052a6e35906a5902e6c"
+        ]
+      ],
+      [
+        "G199",
+        "csp_FengGo",
+        [
+          "https://raw.githubusercontent.com/jigedos/1024/master/spider2.jar",
+          "0baaee5d8179afcf1134b623338b5b3ce1c315d9688fade1203f2c37fe062c23"
+        ]
+      ],
+      [
+        "G076",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/dd.py",
+          "5844add7e5157506821a84a5867036c1ea0fdd6194829a89b64e16e1e99fd602"
+        ]
+      ],
+      [
+        "G038",
+        "",
+        [
+          "https://jsnz.pages.dev/f/f7b46c7f.js",
+          "d80d431c3e30095b3007bc41c024fba9dddcd4efcfcb31186b850e0f6f568e83"
+        ]
+      ],
+      [
+        "G183",
+        "csp_XYQHiker",
+        [
+          "https://raw.liucn.cc/box/libs/jar/XYQH.jar",
+          "63344691801bbe14e31247748ef374dbd06f8de92c5e0f322e267c33b579f4d8"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/xyq/电影牛.json",
+          "72c97fe14613166995889071849e25a3de233c55e19df75cc39367ff27dc2012"
+        ]
+      ],
+      [
+        "G232",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/c.jar",
+          "202a342db03fe47581505b03eecd182d3b6c3b0bd88054c13d8e33ad8ebae747"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/c/热播之家.json",
+          "8844143b59c025e5e4fdf7b6b7f484d17a8318e1a765a5de14d44ec4e8a942ba"
+        ]
+      ],
+      [
+        "G039",
+        "",
+        [
+          "https://jsnz.pages.dev/f/6b9e7fca.js",
+          "04850000c6de2717bfd383567f89bbf738ad1b46f71793cf1e5a322af5dc1d48"
+        ]
+      ],
+      [
+        "G125",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/微云短剧.json",
+          "0ce1e5b1101f8edac7627a5a7d369f26159cd2bd22d363f81b686624c4397658"
+        ]
+      ]
+    ],
+    [
+      [
+        "G228",
+        "csp_XBPQ",
+        [
+          "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
+          "6b727c38e839f6f31a1229c1f94d1fbd20178e61c898093f1439e5cf74d62e9f"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/hccx/555电影.json",
+          "29334ab5683eaece729eff11026a1457e1dc605d2c6ab9f89063f948a03064a9"
+        ]
+      ],
+      [
+        "G227",
+        "csp_Ying",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/app.jar",
+          "54e8b1d0ad47150f1356bd82ed5d110eb1223ff6b69080fb383ec676ad550d42"
+        ]
+      ],
+      [
+        "G218",
+        "csp_CandyMuj_dmxq",
+        [
+          "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "9cd4cea84b0456468f8f511c176afc3df71bba470715cf1b4a67dabf886ca5b9"
+        ]
+      ],
+      [
+        "G113",
+        "csp_YCyz",
+        [
+          "https://raw.githubusercontent.com/liu673cn/box/main/fty.jar",
+          "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
+        ]
+      ],
+      [
+        "G239",
+        "csp_XYQHiker",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json",
+          "af11fca7696a80f5d57df05877a6a2a64fa91c191cde06b1dc6fa3a65eecbb7f"
+        ]
+      ],
+      [
+        "G202",
+        "csp_Bili",
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907"
+        ],
+        [
+          "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/Bili.json",
+          "7e279e00c8eed67054794fb0811b7cf26d56ea5f795389c3f3cb5ef40708a0ed"
+        ]
+      ],
+      [
+        "G066",
+        "",
+        [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/国外剧APP.py",
+          "362440d7d8d9890e00cd8805b3eb9bd5f2b149aa7519fb8747a84cc9b3b2db25"
+        ]
+      ],
+      [
+        "G058",
+        "",
+        [
+          "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
+          "a8e4be5c432feb45b79af2e379669d35a2258cd5cbccffdf4b7d43de83573a3e"
+        ]
+      ],
+      [
+        "G143",
+        "csp_Wetv",
+        [
+          "https://cccimg.com/down.php/6bcb3de5f0d7c9b3d4f19cfe9a314ab2.jar",
+          "f317a2b97fd28fb3c3814f2bda631c7e6ff87b6dcbd8286410daac0ee9207357"
+        ]
+      ]
+    ],
+    [
+      [
+        "G062",
+        "",
+        [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/央视综艺.py",
+          "9b269e2930570cf2d37c66c7b4ef476dc70dbc2d443929bc3ba48c45704d7f0c"
+        ]
+      ],
+      [
+        "G083",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/界影视.py",
+          "d830d02bbb89d1ece1a0a026e7d0dbb16b32f70d527b8163bd7039ff36882a26"
+        ]
+      ],
+      [
+        "G071",
+        "",
+        [
+          "https://raw.githubusercontent.com/maoystv/6/main/PY/腾爱优芒B.py",
+          "2cc26aa2bdc440852ae8d15a9fd07684f3a2ef22cb58717eb615dc9134b514ee"
+        ]
+      ],
+      [
+        "G132",
+        "csp_XBPQ",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+          "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16"
+        ],
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/json/量子短剧.json",
+          "e2e2ba67e3a32e29988bc133e2a8039a74b5143a39c04c3085ddfe7dd6c0fcbc"
+        ]
+      ],
+      [
+        "G035",
+        "",
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/js/drpy2.min.js",
+          "67f4f6b460db1ec7ef50585953ce826c5263ca91d72958490ef4702b4e154fe1"
+        ],
+        [
+          "https://cnb.cool/fish2035/xs/-/git/raw/main/js/路漫漫.js",
+          "1a0eb51705ae674bad0df4c9af44396c2ec0804bd311848e2cd7c7dbcb25c76f"
+        ]
+      ],
+      [
+        "G220",
+        "csp_CandyMuj_nkvod",
+        [
+          "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "9cd4cea84b0456468f8f511c176afc3df71bba470715cf1b4a67dabf886ca5b9"
+        ]
+      ],
+      [
+        "G077",
+        "",
+        [
+          "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享巴卜.py",
+          "67dbe005d29f75495ec57a8bab3580eb32b21f031f506fc41975e2f76146bc58"
+        ]
+      ],
+      [
+        "G161",
+        "csp_Bili",
+        [
+          "https://raw.liucn.cc/box/libs/jar/XBPQ.jar",
+          "8dbf67664700696e9b63745f06b4c6984bad82e9fe1cd3d8d9515e44a505e495"
+        ],
+        [
+          "https://raw.liucn.cc/box/libs/bili.json",
+          "3da8fc1ab0ecc1eef756c2db5c597617d42e9465176a073f859cf136d0656de2"
+        ]
+      ]
+    ]
+  ]
+}

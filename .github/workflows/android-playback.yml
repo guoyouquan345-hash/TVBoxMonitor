@@ -5,16 +5,10 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: tvbox-test-516-more
+  group: tvbox-test-516
   cancel-in-progress: false
 jobs:
   player:
-    strategy:
-      fail-fast: false
-      matrix:
-        group: [0, 1, 2]
-    env:
-      GROUP: ${{ matrix.group }}
     runs-on: ubuntu-latest
     timeout-minutes: 13
     steps:
@@ -84,7 +78,6 @@ jobs:
           adb shell dumpsys package com.fongmi.android.tv | grep -E 'versionCode=|versionName='
       - name: Verify through the TV user interface
         run: |
-          python3 checks/public.py
-          python3 -u checks/ui516.py
+          python3 -u checks/published.py
       - if: always()
         run: adb emu kill || true

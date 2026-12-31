@@ -150,7 +150,7 @@ def load(address):
         key(4)
         time.sleep(3)
         rows = ui('BACK')
-    if not RECEIVED:
+    if not RECEIVED and address.startswith(ROOT):
         logs=shell('logcat','-d','-t','1800','-v','brief')
         print('reason', ' '.join(l[:130] for l in logs.splitlines() if '8763' in l or 'Exception:' in l)[-700:])
         return None

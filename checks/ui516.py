@@ -165,16 +165,18 @@ def choose(rows,site):
         if site['key'] not in ('CNTV','CCTV9','DOCPY','COLUMNS','DOCJS') and any(n['id']=='name' for n in rows):
             break
         tab = find(rows,texts=['纪录片','机智过人第三季','CCTV-9纪录','CCTV-9 纪录','CCTV-9','电影','院线电影','故事片','Movies','推荐','热门','电视剧','国产剧','短剧','全部','热播','剧集','国产动漫'])
-        if tab:
+        if not tab:tab=find(rows,texts=['国漫','男频','都市','日漫','古装','动漫','预告','频道','喜剧'])
+        if not tab:
+            if i:break
+        else:
             tap(tab)
-            if i==1:key(23)
-        elif i==0 and find(rows,texts=['Home','首页']):tap(find(rows,texts=['Home','首页']))
-        else: break
+            if i==0:key(23)
         time.sleep(4)
         rows=ui('CATALOGUE')
+        if any(n['id']=='name' for n in rows): break
     target=item()
     if not target:
-        target=next((n for n in rows if n['id'] in ('name','title') and n['caption'] and n['caption'] not in ('OKTV',site['key']) and
+        target=next((n for n in rows if n['id'] in ('name','title') and n['caption'] and n['caption'] not in ('OKTV',site['key'],'纪录片','机智过人第三季','国漫','都市','男频','Home') and
                      not re.search('演唱|歌曲|MV|音乐|歌舞|艺术|直播|电影频道|CCTV|写真|福利|情色|伦理|写真|成人|私密',n['caption'])),None)
     if not target:
         print('No eligible programme')
@@ -196,9 +198,9 @@ def run():
     server=ThreadingHTTPServer(('127.0.0.1',8763),Handler)
     Thread(target=server.serve_forever,daemon=True).start()
     adb('reverse','tcp:8763','tcp:8763')
-    from extended import additional
+    from remote import targets
     group=os.environ.get('GROUP','base')
-    source=fixture(PAGES,ROOT) if group=='base' else additional(PAGES,ROOT,int(group))
+    source=fixture(PAGES,ROOT) if group=='base' else targets(int(group))
     for site in source:
         RECEIVED.clear()
         print('TEST',site['key'])

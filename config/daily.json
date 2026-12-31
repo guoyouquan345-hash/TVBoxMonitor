@@ -33,16 +33,21 @@
     ],
     "Tel9980": [
       "https://raw.githubusercontent.com/tel9980/LunaTV-config/main/jin18.json"
+    ],
+    "WDXwang": [
+      "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
     ]
   },
   "regional_lists": [
     {
       "name": "嘉兴移动 · 地区线路",
-      "url": "https://cdn.jsdmirror.com/gh/Xuaner183/Zhejiang-CMCC-IPTV@main/Zhejiang-Jiaxing-CMCC-IPTV.m3u"
+      "url": "https://cdn.jsdmirror.com/gh/Xuaner183/Zhejiang-CMCC-IPTV@main/Zhejiang-Jiaxing-CMCC-IPTV.m3u",
+      "carrier_only": true
     },
     {
       "name": "浙江移动 · 地区线路",
-      "url": "https://cdn.jsdmirror.com/gh/aefa6/IPTV@release/tv.m3u"
+      "url": "https://cdn.jsdmirror.com/gh/aefa6/IPTV@release/tv.m3u",
+      "carrier_only": true
     },
     {
       "name": "央视卫视 · IPv6 备用",

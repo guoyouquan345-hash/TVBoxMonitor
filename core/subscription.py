@@ -17,7 +17,8 @@ PROBES = {"vod": probe_vod, "live": probe_live, "hls": probe_hls}
 ALIASES = {
     "bfzyapi.com": "apibfzy.com", "cj.lziapi.com": "lzzyapi.com",
     "caiji.dyttzyapi.com": "api.dyttcj.com", "ffzy5.tv": "ffzy.tv",
-    "suonizy.com": "suoniapi.com",
+    "suonizy.com": "suoniapi.com", "360zyzz.com": "360zy.com",
+    "api.wujinapi.cc": "api.wujinapi.com", "api.wujinapi.me": "api.wujinapi.com",
 }
 BLOCKED = re.compile(r"成人|福利|情色|伦理|色情|博彩|三级片|成人视频|18禁|写[真眞]|私密|成人向|porn|xxx|nsfw|qist|"
                      r"/dom_3\.txt|/oversea_|/yylunbo\.m3u|peterhchina.github.io/iptv/CNTV-V4", re.I)
@@ -70,6 +71,10 @@ def identity(kind, url):
     host = p.hostname.lower()
     if kind == "vod":
         host = ALIASES.get(host, host)
+    if host in {"gh-proxy.org", "gh-proxy.com", "ghproxy.net"}:
+        proxied = re.fullmatch(r"/(?:https://)?raw[.]githubusercontent[.]com/([^/]+/[^/]+)/(?:refs/heads/)?([^/]+)/(.+)", p.path)
+        if proxied:
+            return "github/" + proxied[1].lower() + "/" + proxied[2] + "/" + proxied[3]
     repo = None
     if host == "raw.githubusercontent.com":
         repo = re.fullmatch(r"/([^/]+/[^/]+)/([^/]+)/(.+)", p.path)
@@ -229,6 +234,18 @@ def refresh(current, seed, policy, old_state, today, fetch, deep=False):
     for k in KINDS:
         for url, item in baseline[k].items():
             pool[k].setdefault(url, item)
+    regional = {item["url"] for item in policy.get("regional_lists", []) if item.get("carrier_only")}
+    def run_task(task):
+        k, url = task
+        result = check(task, fetch)
+        if (not result or "samples" not in result or not result.get("allow_new")
+                or url in active[k] or url in regional):
+            return result
+        # Stronger admission test: a public HLS manifest must open, even if the
+        # metadata API itself responds normally. No key or media segment reads.
+        result["allow_new"] = any(check(("hls", v), fetch) == {} for v in result["samples"])
+        return result
+
     with ThreadPoolExecutor(max_workers=6) as executor:
         sources = dict(policy["feeds"])
         if deep or old_state.get("follow_up") == today.isoformat():
@@ -246,11 +263,11 @@ def refresh(current, seed, policy, old_state, today, fetch, deep=False):
                 labels[k][url] = label
                 known[k].add(alias)
         jobs = [(k, u) for k in KINDS for u in pool[k]]
-        results = dict(zip(jobs, executor.map(lambda task: check(task, fetch), jobs)))
+        results = dict(zip(jobs, executor.map(run_task, jobs)))
 
         if deep:
             # Two independent reads on the weekly run. A disagreement cannot add or remove.
-            second = executor.map(lambda task: check(task, fetch), jobs)
+            second = executor.map(run_task, jobs)
             for task, again in zip(jobs, second):
                 first = results[task]
                 if (first is None) != (again is None) or (again and again.get("restricted")):
@@ -260,6 +277,8 @@ def refresh(current, seed, policy, old_state, today, fetch, deep=False):
     state = {"date": today.isoformat(), "streaks": {}}
     if deep:
         state["follow_up"] = date.fromordinal(today.toordinal()+1).isoformat()
+    previous_additions = old_state.get("added_today", {}) if old_state.get("date") == today.isoformat() else {}
+    state["added_today"] = {}
     summary = {"date": today.isoformat(), "deep": deep, "feeds": {f: bool(rows) for f, rows in feeds.items()}}
     chosen = {k: dict(active[k]) for k in KINDS}
     for k in KINDS:
@@ -298,7 +317,7 @@ def refresh(current, seed, policy, old_state, today, fetch, deep=False):
                 del chosen[k][u]
                 log["removed"].append(item["name"])
             elif (not present and count >= policy["add_after_days"]
-                  and len(log["added"]) < policy["max_new_per_group"]):
+                  and previous_additions.get(k, 0) + len(log["added"]) < policy["max_new_per_group"]):
                 row = item or new_entry(k, u, labels[k][u], data, chosen[k])
                 if row:
                     chosen[k][u] = row
@@ -307,6 +326,7 @@ def refresh(current, seed, policy, old_state, today, fetch, deep=False):
                     covered.update(streams or ())
             else:
                 state["streaks"][sid] = {"date": today.isoformat(), "count": count}
+        state["added_today"][k] = previous_additions.get(k, 0) + len(log["added"])
         log["published"] = len(chosen[k])
     output = render(current, seed, chosen)
     summary["changed"] = output != current

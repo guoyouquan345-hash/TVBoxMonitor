@@ -128,7 +128,14 @@ def probe_vod(url, fetch):
     fingerprint = _fingerprint((_id(v, "vod_id"), _label(v, "vod_name")) for v in home[:20])
     urls = [ep.partition("$")[2].strip() if "$" in ep else ep.strip() for ep in episodes]
     direct = any(_web(v) and urlsplit(v).path.lower().endswith((".m3u8", ".mp4")) for v in urls)
-    return {"categories": [chosen, *(k for k in categories if k != chosen)], "fingerprint": fingerprint,
+    tests = []
+    for row in titles[:4]:
+        for piece in re.split(r"\$\$\$|#", _label(row, "vod_play_url")):
+            link = piece.split("$", 1)[-1].strip()
+            if link.startswith("https://") and link.lower().endswith(".m3u8") and "?" not in link and _web(link):
+                tests.append(link)
+                break
+    return {"samples": list(dict.fromkeys(tests))[:2], "categories": [chosen, *(k for k in categories if k != chosen)], "fingerprint": fingerprint,
             "allow_new": direct}
 
 
@@ -174,7 +181,9 @@ def probe_live(url, fetch):
     streams = frozenset(link for _, link in channels)
     if len(names) < 2 or len(streams) < 2:
         raise ValueError("直播清单缺少多个有效频道")
-    return {"count": len(names), "fingerprint": _fingerprint(channels), "streams": streams, "allow_new": not unsafe}
+    samples = sorted({link for link in streams if link.startswith("https://")
+                      and link.lower().endswith(".m3u8") and "?" not in link and "#" not in link})
+    return {"samples": samples[:2], "count": len(names), "fingerprint": _fingerprint(channels), "streams": streams, "allow_new": not unsafe}
 
 
 def probe_hls(url, fetch):

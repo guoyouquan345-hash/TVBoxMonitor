@@ -110,6 +110,32 @@ class DailyTests(unittest.TestCase):
             self.assertIsNone(address(bad, LIVE, "live"))
         self.assertEqual(address("./foo.txt", LIVE, "live"), "https://channels.example/foo.txt")
 
+    def test_weekly_api_site_and_next_day(self):
+        self.policy["weekly_feeds"] = self.policy.pop("feeds")
+        self.policy["feeds"] = {}
+        self.feed = {"api_site": {"plus": {"api": NEW, "name": "影视"} }}
+        self.run_at(0, True)
+        self.assertNotIn(NEW, catalog(self.config)["vod"])
+        self.run_at(1)
+        self.assertIn(NEW, catalog(self.config)["vod"])
+
+    def test_new_vod_requires_manifest_when_samples_provided(self):
+        old = self.probe
+        def probe(task, f):
+            return dict(old(task, f), allow_new=True, samples=[]) if task[1] == NEW else old(task, f)
+        self.probe = probe
+        self.run_at(0)
+        self.run_at(1)
+        self.assertNotIn(NEW, catalog(self.config)["vod"])
+
+    def test_same_day_cap_cannot_be_bypassed_by_rerun(self):
+        self.policy["max_new_per_group"] = 1
+        self.feed["sites"].append(dict(name="第二", type=1, api=NEW.replace("other.", "another.")))
+        self.run_at(0)
+        self.run_at(1)
+        self.run_at(1)
+        self.assertEqual(len(self.config["sites"]), len(self.seed["sites"])+1)
+
     def test_identity_and_gap(self):
         self.assertEqual(identity("vod","https://bfzyapi.com/api.php/provide/vod/"),
                          identity("vod","https://apibfzy.com/api.php/provide/vod"))

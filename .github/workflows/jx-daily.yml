@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '37 20 * * *'  # 04:37 China Standard Time (UTC+8)
   workflow_dispatch:
+    inputs:
+      deep:
+        description: 扩大候选清单并复检两轮
+        type: boolean
+        default: true
   push:
     branches: [main]
     paths: ['.github/workflows/jx-daily.yml']
@@ -33,7 +38,11 @@ jobs:
           python -m unittest discover -s tests -v
       - name: Check endpoints and build subscription
         run: |
-          python daily.py --write
+          if [[ "${{ github.event_name }}" == push || "${{ inputs.deep }}" == true ]]; then
+            python daily.py --write --deep
+          else
+            python daily.py --write
+          fi
           python -m json.tool jx.json > /dev/null
           cat output/jx-report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Publish checked files

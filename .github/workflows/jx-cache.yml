@@ -1,0 +1,77 @@
+name: 嘉兴订阅缓存刷新
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - jx.json
+      - .github/workflows/jx-cache.yml
+  # A push made by jx-daily with GITHUB_TOKEN does not raise another push run.
+  workflow_run:
+    workflows: ['嘉兴订阅每日维护']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: 只核对原地址，不提交刷新
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 */3 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jx-cache-${{ github.event_name == 'schedule' && 'verify' || 'update' }}
+  cancel-in-progress: false
+
+jobs:
+  cache:
+    if: >-
+      github.repository == 'guoyouquan345-hash/TVBoxMonitor' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         github.event.workflow_run.head_repository.full_name == github.repository &&
+         github.event.workflow_run.head_branch == 'main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: 识别实际发布，跳过只更新报告的提交
+        id: trigger
+        env:
+          EVENT: ${{ github.event_name }}
+          START: ${{ github.event.workflow_run.head_sha }}
+          CHECK_ONLY: ${{ inputs.check_only }}
+        run: |
+          set -euo pipefail
+          mode=publish
+          case "$EVENT" in
+            schedule) mode=check ;;
+            workflow_dispatch)
+              if [[ "$CHECK_ONLY" == true ]]; then mode=check; fi ;;
+            workflow_run)
+              # A successful daily run either pushes one commit or makes no changes.
+              if [[ "$(git rev-parse HEAD^)" != "$START" ]] || git diff --quiet HEAD^ HEAD -- jx.json; then
+                mode=check
+              fi ;;
+          esac
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+
+      - name: 刷新订阅并回读原地址
+        if: steps.trigger.outputs.mode == 'publish'
+        env:
+          JSDMIRROR_API_KEY: ${{ secrets.JSDMIRROR_API_KEY }}
+        run: python3 -I core/jx_cache.py publish
+
+      - name: 仅回读原地址
+        if: steps.trigger.outputs.mode == 'check'
+        run: python3 -I core/jx_cache.py check

@@ -1030,6 +1030,263 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60
+    },
+    {
+      "key": "G062",
+      "name": "央视 · 综艺",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/央视综艺.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "G065",
+      "name": "七猫 · 影视与短剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/七猫.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "G175",
+      "name": "盒马短剧 · 精选",
+      "type": 3,
+      "api": "csp_HeMa",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "changeable": 0
+    },
+    {
+      "key": "G176",
+      "name": "聚合短剧",
+      "type": 3,
+      "api": "csp_JuheShortDrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "changeable": 0
+    },
+    {
+      "key": "G081",
+      "name": "果果短剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/果果短剧.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G124",
+      "name": "天龙短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/lege0001/TVbox@main/TV/json/天龙短剧.json"
+    },
+    {
+      "key": "G126",
+      "name": "明星短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/lege0001/TVbox@main/TV/json/明星短剧.json"
+    },
+    {
+      "key": "G139",
+      "name": "哆啦新番社",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar",
+      "ext": "https://cnb.cool/fish2035/xs/-/git/raw/main/XBPQ/哆啦新番社.json",
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "G140",
+      "name": "哔哩哔哩 · 综合",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-3b39d08338d1fd4e.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/larry-biu/tvbox-config@main/assets/bili-4-c6bf54481866c845.json"
+    },
+    {
+      "key": "G146",
+      "name": "哔哩哔哩 · 影视解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-3b39d08338d1fd4e.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/larry-biu/tvbox-config@main/assets/bili-5-e9570f094d76f957.json"
+    },
+    {
+      "key": "G155",
+      "name": "魔都动漫",
+      "type": 3,
+      "api": "csp_MoDu",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar"
+    },
+    {
+      "key": "G039",
+      "name": "兔小贝 · 故事与国学",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/6b9e7fca.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G205",
+      "name": "兔小贝 · 系列动画",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://jihulab.com/ymz1231/jar/-/raw/main/ymz.jar",
+      "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兔小贝2.json"
+    },
+    {
+      "key": "G086",
+      "name": "糖豆 · 舞蹈健身",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享者糖豆.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "G244",
+      "name": "农民影视",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/xyq254245/xyqonlinerule@main/XYQHiker/农民影视.json"
+    },
+    {
+      "key": "G044",
+      "name": "咕噜影视",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/咕噜咕噜.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "G074",
+      "name": "咕噜 · 含港剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享咕噜.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G038",
+      "name": "影视合集",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7b46c7f.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G045",
+      "name": "大师兄影视",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/大师兄.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G067",
+      "name": "歪比巴卜",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/歪比.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "G068",
+      "name": "新河影视 · 搜索",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享新河.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "G069",
+      "name": "极速追剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/极速追剧.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "G046",
+      "name": "瓜子影院",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜娃子.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "G057",
+      "name": "爱电影",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/dxyc0922/Tvbox4.x_api@main/脚本/html/爱电影.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "G042",
+      "name": "小苹果",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/小苹果APP.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
     }
   ],
   "lives": [

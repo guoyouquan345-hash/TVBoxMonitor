@@ -289,5 +289,487 @@
     "frames": 361,
     "duration_ms": 20078,
     "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53006464794/job/164125293625"
+  },
+  "G062": {
+    "file_sha256": "9b269e2930570cf2d37c66c7b4ef476dc70dbc2d443929bc3ba48c45704d7f0c",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G062",
+      "name": "央视 · 综艺",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/央视综艺.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    "client": "5.1.6",
+    "site_sha256": "7040e3febb86eac475f1ae6b1de23b7cb4f748923b774980ec8883cb233ef313",
+    "frames": 354,
+    "duration_ms": 15764,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53011098128/job/164140849700"
+  },
+  "G065": {
+    "file_sha256": "a570434c68c38719de51f881862e32a5de613768e5843209fd933753b93a657d",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G065",
+      "name": "七猫 · 影视与短剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/七猫.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "bb3e9f22feae9012ddc1d2084599d1a37ed3b19115a188e32673c7dc804e3bf1",
+    "frames": 457,
+    "duration_ms": 19364,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276344"
+  },
+  "G175": {
+    "file_sha256": "ecd497ec1f3314b2bd9267ce74d1c3ca8eadde971d67fe69648d3b85868f9418",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G175",
+      "name": "盒马短剧 · 精选",
+      "type": 3,
+      "api": "csp_HeMa",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "a764aa245356771e41d0896d1705ebd78d86d19caad61b592613e77e4e6fa02e",
+    "frames": 381,
+    "duration_ms": 16549,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244659"
+  },
+  "G176": {
+    "file_sha256": "ecd497ec1f3314b2bd9267ce74d1c3ca8eadde971d67fe69648d3b85868f9418",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G176",
+      "name": "聚合短剧",
+      "type": 3,
+      "api": "csp_JuheShortDrama",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "acd4215745c8b4f27afc4321b3bf1304b642af5083d867956ca751e07e3a843e",
+    "frames": 408,
+    "duration_ms": 32453,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53063086480/job/164312540147"
+  },
+  "G081": {
+    "file_sha256": "dd7a65e67a8e2d67e9dcbb0d3fc5454ff4d85cda26de419b7918b100c7ee2be0",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G081",
+      "name": "果果短剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/果果短剧.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "955aa759844744427e420058410022299936051b1bc093bda4f681b9cebe3015",
+    "frames": 405,
+    "duration_ms": 17334,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276344"
+  },
+  "G124": {
+    "file_sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
+    "ext_sha256": "408242cb7013a84a95788a7a86a2cfed0d7467632dcce1f5b4ef129830523db0",
+    "entry": {
+      "key": "G124",
+      "name": "天龙短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/lege0001/TVbox@main/TV/json/天龙短剧.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "65fcc6bebd8035af3757e8e1f3e707096d9c26b24e781aa484edb3d09a8167f2",
+    "frames": 289,
+    "duration_ms": 12159,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244725"
+  },
+  "G126": {
+    "file_sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
+    "ext_sha256": "7539491d3fbca35bdb26aa984a7a8d628f6eb2355979c01fbeac207319969b90",
+    "entry": {
+      "key": "G126",
+      "name": "明星短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/jar/xyqxbpq.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/lege0001/TVbox@main/TV/json/明星短剧.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "c4629700e0ec4b16eabb0db8dc86054aab4ff0b9f01886bb52522efc708e5f50",
+    "frames": 321,
+    "duration_ms": 15424,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244660"
+  },
+  "G139": {
+    "file_sha256": "143c93e91cd88bebbad57e8a1ffe23f4acb1904bc9ca3189819e522d1b33f655",
+    "ext_sha256": "6821f8cdb4dcdc429d8e1c49168b7a842400cd16c3f285b02610e94e82c40424",
+    "entry": {
+      "key": "G139",
+      "name": "哆啦新番社",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar",
+      "ext": "https://cnb.cool/fish2035/xs/-/git/raw/main/XBPQ/哆啦新番社.json",
+      "style": {
+        "type": "list"
+      }
+    },
+    "client": "5.1.6",
+    "site_sha256": "89258a2a47f4d1d729d61a11cde0ce7e716a3f000763ba6c9ab7eed0fb497b44",
+    "frames": 344,
+    "duration_ms": 14363,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244659"
+  },
+  "G140": {
+    "file_sha256": "3b39d08338d1fd4e2e9d6869ed85eca5197d05816300cfb5b5e03d86a972b5a2",
+    "ext_sha256": "c6bf54481866c845df96777fe3ef9d80aab29f4e345fb1caff4830c7df6612d7",
+    "entry": {
+      "key": "G140",
+      "name": "哔哩哔哩 · 综合",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-3b39d08338d1fd4e.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/larry-biu/tvbox-config@main/assets/bili-4-c6bf54481866c845.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "810243d833bea023a338dca96157ec2edf10154d9d43c61e9186c52555b2ee3d",
+    "frames": 364,
+    "duration_ms": 16265,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53011098128/job/164140849997"
+  },
+  "G146": {
+    "file_sha256": "3b39d08338d1fd4e2e9d6869ed85eca5197d05816300cfb5b5e03d86a972b5a2",
+    "ext_sha256": "e9570f094d76f9570d5b0e76ce372a5f02cb8968cd12623d215d6f1a184536c1",
+    "entry": {
+      "key": "G146",
+      "name": "哔哩哔哩 · 影视解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/assets/bili-3b39d08338d1fd4e.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/larry-biu/tvbox-config@main/assets/bili-5-e9570f094d76f957.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "3d4d698afa2705caeb8d371da9d6ac9409a71126c2d1eb4a782e0f5308052758",
+    "frames": 363,
+    "duration_ms": 16052,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53012769004/job/164146459547"
+  },
+  "G155": {
+    "file_sha256": "143c93e91cd88bebbad57e8a1ffe23f4acb1904bc9ca3189819e522d1b33f655",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G155",
+      "name": "魔都动漫",
+      "type": 3,
+      "api": "csp_MoDu",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cnb.cool/fish2035/xs/-/git/raw/main/spider.jar"
+    },
+    "client": "5.1.6",
+    "site_sha256": "acec1609d0e01235cd7ff048b6224dffbd5cbf5e7650c85d378c9dafa626cef5",
+    "frames": 352,
+    "duration_ms": 15702,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244274"
+  },
+  "G039": {
+    "file_sha256": "04850000c6de2717bfd383567f89bbf738ad1b46f71793cf1e5a322af5dc1d48",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G039",
+      "name": "兔小贝 · 故事与国学",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/6b9e7fca.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "ff65305036592545913ef163b45cf0e03f4316197acb91a69cd82aa85650fa46",
+    "frames": 381,
+    "duration_ms": 16896,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53011098128/job/164140849620"
+  },
+  "G205": {
+    "file_sha256": "90583683bd79fe45e9ff161e38441a45e9bb0d7520274b55bb51cf4eb8e70289",
+    "ext_sha256": "59fcfa86698833b7099e751dd3d0758252ebcd8ff368da7924aedd299e34b96f",
+    "entry": {
+      "key": "G205",
+      "name": "兔小贝 · 系列动画",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://jihulab.com/ymz1231/jar/-/raw/main/ymz.jar",
+      "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兔小贝2.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "65477d65e165218014b42448fe5eba718fb79a720ec02d4111cc55db9c876a66",
+    "frames": 362,
+    "duration_ms": 16532,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244690"
+  },
+  "G086": {
+    "file_sha256": "cde6dd0bdcfae7e6eb627c0e46c35af1c9414024f6a0477f348d9785cb47c1c9",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G086",
+      "name": "糖豆 · 舞蹈健身",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享者糖豆.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    "client": "5.1.6",
+    "site_sha256": "1e74edd6e530cc5fe971bfbe51482ed265b035c8ed12a79c27c5f99b2752fbfc",
+    "frames": 333,
+    "duration_ms": 15630,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244725"
+  },
+  "G244": {
+    "file_sha256": "cf4a252873ac102aad89cd4734440ca27f693268671963cbe1e22e24e2923907",
+    "ext_sha256": "5e1491cc055b5e2e1efde73a23c041192a953ba7dddc61e1cb9cdf3b6cab3c97",
+    "entry": {
+      "key": "G244",
+      "name": "农民影视",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+      "ext": "https://cdn.jsdmirror.com/gh/xyq254245/xyqonlinerule@main/XYQHiker/农民影视.json"
+    },
+    "client": "5.1.6",
+    "site_sha256": "3adc0e29e5e2124e8a5eec2107759409876302460e12d0c0f026d4933a45f6aa",
+    "frames": 277,
+    "duration_ms": 14165,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244687"
+  },
+  "G044": {
+    "file_sha256": "9011415ba8927d39c2b402cdaebcbe0fa150da12058ce3cf5efa9580a4f24ca9",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G044",
+      "name": "咕噜影视",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/咕噜咕噜.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    "client": "5.1.6",
+    "site_sha256": "edee2aef5c3713483838f077f7e37ed4fe84f69e16d42e52bea7ae15eacc96ae",
+    "frames": 381,
+    "duration_ms": 18161,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244776"
+  },
+  "G074": {
+    "file_sha256": "62c3dd6b5c3977fd4bc9739fc192768c6d4589b5ca92411b46ceec0060aaa9c4",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G074",
+      "name": "咕噜 · 含港剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享咕噜.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "16572e0e2f1109fff0b42e9fecc6831d7bed2954eb650d88b60bb3afc5bbfa4c",
+    "frames": 405,
+    "duration_ms": 17165,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276641"
+  },
+  "G038": {
+    "file_sha256": "d80d431c3e30095b3007bc41c024fba9dddcd4efcfcb31186b850e0f6f568e83",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G038",
+      "name": "影视合集",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7b46c7f.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "9eb371b9ea175d376738a2881003f2a8335400cb3933e19bbf7689ae9e08a938",
+    "frames": 461,
+    "duration_ms": 19781,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276632"
+  },
+  "G045": {
+    "file_sha256": "88b051ac12ba1584467b246f7b99bfcc4ee918105284dbf3b720f9f1b6107cbb",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G045",
+      "name": "大师兄影视",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/大师兄.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "ab76a8d0f91c48bb2332a86c9a2e300501cc66fcf416c90fea6a4f38e4087696",
+    "frames": 386,
+    "duration_ms": 16383,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276641"
+  },
+  "G067": {
+    "file_sha256": "f9a47134bc914977a74622b1674291d18339657192a5964152f1f8b2c1b8f0c6",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G067",
+      "name": "歪比巴卜",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/歪比.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "37ccc2f14ca61aef00d5426f55c165f8a78d300b231a547049de7723acd45d3d",
+    "frames": 381,
+    "duration_ms": 15414,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53012769004/job/164146459623"
+  },
+  "G068": {
+    "file_sha256": "288abcf5d38494d98beded143675a8184a3cbbd4d526f980bffa5e2818417d35",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G068",
+      "name": "新河影视 · 搜索",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/分享新河.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "80e0e09ff850f9ea8a84ae19277837cade6e57727dd5ee69e309f75b317d26c0",
+    "frames": 380,
+    "duration_ms": 16253,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53012769004/job/164146459585"
+  },
+  "G069": {
+    "file_sha256": "73d3f8ef2e773590339dee51be1bedf06ba0ae9883b3ea8aa760b30b237a0025",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G069",
+      "name": "极速追剧",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/maoystv/6@main/PY/极速追剧.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "7755e6f6aadfabd5f65600727c14b58f6b67d78224561772b81b435c01163f3e",
+    "frames": 401,
+    "duration_ms": 17199,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53013015372/job/164147276632"
+  },
+  "G046": {
+    "file_sha256": "2a586a6ecec24a6fc940ec7e44c96342a6db7964e917c1e68fadc04ac77d2166",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G046",
+      "name": "瓜子影院",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜娃子.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    "client": "5.1.6",
+    "site_sha256": "8bca60a7baa6df27b16a97ab712f125a745ac01d7947480d96fabff2d56dd7d2",
+    "frames": 357,
+    "duration_ms": 15057,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244697"
+  },
+  "G057": {
+    "file_sha256": "93d178eb2d7c2e7a8424b8fd42b0f4f73ffc6f156816d1052d5e0fe2baa5fe7c",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G057",
+      "name": "爱电影",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/dxyc0922/Tvbox4.x_api@main/脚本/html/爱电影.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    "client": "5.1.6",
+    "site_sha256": "263b84bbb4889ccd1480a962bb8a0a18de3f64922dab051087cc8f39ae6fa998",
+    "frames": 358,
+    "duration_ms": 15729,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244690"
+  },
+  "G042": {
+    "file_sha256": "0722345efd4fdadf30db06cf10f406422d956ec8a0498b93d526f48a7dec34f0",
+    "ext_sha256": "",
+    "entry": {
+      "key": "G042",
+      "name": "小苹果",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/tushen6/James@main/py/小苹果APP.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    "client": "5.1.6",
+    "site_sha256": "fa28ba98c4768669edcc44794c6bd63e96bc459d326e7df43fd970028f1407fb",
+    "frames": 337,
+    "duration_ms": 14068,
+    "run": "https://github.com/guoyouquan345-hash/TVBoxMonitor/actions/runs/53009132839/job/164134244646"
   }
 }

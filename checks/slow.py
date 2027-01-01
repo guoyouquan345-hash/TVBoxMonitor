@@ -90,7 +90,7 @@ def choose(rows,d):
     d['home']=[tag(n['caption']) for n in opts[:12]]
     eligible=tabs(rows)
     d['tabs']=[tag(n['caption']) for n in eligible[:16]]
-    forced = {'G061': '特别节目', 'G065': '电影', 'G074': '港剧', 'G237': '国漫'}.get(d['key'])
+    forced = {'G138': '电视剧'}.get(d['key'])
     if forced:
         opts=[]
         eligible=[x for x in eligible if x['caption']==forced]
@@ -178,7 +178,7 @@ def watch(d):
         d['states'].append(3 if 'PlaybackState {state=3,' in media and tv.APP in media else 0)
         d['frames']=len(frames)
         d['ms']=(max(frames)-min(frames))//10**6 if frames else 0
-        if (i>=3 and d['ms']>=15000 and d['frames']>=110 and d['states'][-1]==3
+        if (i>=4 and d['states'][-3:]==[3,3,3] and min(d['counts'][-1]-d['counts'][-2],d['counts'][-2]-d['counts'][-3])>=55 and d['ms']>=15000 and d['frames']>=110 and d['states'][-1]==3
             and sum(n>5 for n in d['motion'])>=2 and d['counts'][-1]>d['counts'][-2]):break
     d['status']='pass' if (d['video'] and d.get('frames',0)>=100 and d.get('ms',0)>=9000
         and d['states'][-1:]==[3] and sum(n>5 for n in d['motion'])>=2

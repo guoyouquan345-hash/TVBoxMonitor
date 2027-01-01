@@ -1,87 +1,31 @@
 [
   [
     [
-      "G038",
-      "",
-      [
-        "https://jsnz.pages.dev/f/f7b46c7f.js",
-        "d80d431c3e30095b3007bc41c024fba9dddcd4efcfcb31186b850e0f6f568e83"
-      ]
-    ],
-    [
-      "G069",
-      "",
-      [
-        "https://raw.githubusercontent.com/maoystv/6/main/PY/极速追剧.py",
-        "73d3f8ef2e773590339dee51be1bedf06ba0ae9883b3ea8aa760b30b237a0025"
-      ]
-    ],
-    [
-      "G061",
-      "",
-      [
-        "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/央库云.py",
-        "7ae7d3379452bcce7ccc3b90bc8bbbc270b65976740e661259c5ac6f1b2239e0"
-      ]
-    ],
-    [
-      "G237",
-      "csp_Dm84",
-      [
-        "https://raw.githubusercontent.com/liu673cn/box/main/fty.jar",
-        "9cd59efecf1a83d8bae5efb76e42a7429de2a11cb0f8bb5dc66723c90e020597"
-      ]
-    ]
-  ],
-  [
-    [
-      "G040",
-      "",
-      [
-        "https://githubproxy.cc/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/动漫共和国.py",
-        "c9a90c188776ce22a801ce2881a72bfe4a5c1239fa52ef785af089b3c70b8516"
-      ]
-    ],
-    [
-      "G081",
-      "",
-      [
-        "https://raw.githubusercontent.com/maoystv/6/main/PY/果果短剧.py",
-        "dd7a65e67a8e2d67e9dcbb0d3fc5454ff4d85cda26de419b7918b100c7ee2be0"
-      ]
-    ],
-    [
-      "G065",
-      "",
-      [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/七猫.py",
-        "a570434c68c38719de51f881862e32a5de613768e5843209fd933753b93a657d"
-      ]
-    ]
-  ],
-  [
-    [
-      "G045",
-      "",
-      [
-        "https://githubproxy.cc/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/大师兄.py",
-        "88b051ac12ba1584467b246f7b99bfcc4ee918105284dbf3b720f9f1b6107cbb"
-      ]
-    ],
-    [
       "G137",
       "csp_KKPan",
       [
         "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
         "fcb03b8caa1a4cc08bcebfb3feed1863a1c42e645d226e18ace42e9a0b9b6db7"
       ]
-    ],
+    ]
+  ],
+  [
     [
-      "G074",
-      "",
+      "G138",
+      "csp_Jike",
       [
-        "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享咕噜.py",
-        "62c3dd6b5c3977fd4bc9739fc192768c6d4589b5ca92411b46ceec0060aaa9c4"
+        "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
+        "fcb03b8caa1a4cc08bcebfb3feed1863a1c42e645d226e18ace42e9a0b9b6db7"
+      ]
+    ]
+  ],
+  [
+    [
+      "G176",
+      "csp_JuheShortDrama",
+      [
+        "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+        "ecd497ec1f3314b2bd9267ce74d1c3ca8eadde971d67fe69648d3b85868f9418"
       ]
     ]
   ]

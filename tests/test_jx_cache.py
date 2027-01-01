@@ -23,6 +23,7 @@ class Network:
             cache.FASTLY: deque([fastly]),
             cache.PUBLIC_PURGE: deque([(200, b'{"status":"finished"}')]),
             cache.MIRROR_PURGE: deque([api]),
+            cache.RECENT: deque([(503, b"")]),
         }
 
     def send(self, url, key=""):
@@ -74,12 +75,48 @@ class CacheTest(TestCase):
         self.assertNotIn(cache.MIRROR_PURGE, f.calls)
 
     def test_job_accepted_but_no_delivery(self):
-        f = Network([OLD] * 6)
+        f = Network([OLD] * 7)
         ok, lines, failed = f.run()
         self.assertFalse(ok or failed)
         self.assertIn("已受理", " ".join(lines))
         self.assertEqual(f.calls.count(cache.MIRROR_PURGE), 1)
-        self.assertEqual(len(f.waits), 5)
+        self.assertGreater(sum(f.waits), 300)
+
+    def test_new_receipt_confirms_only_the_refresh(self):
+        empty = b'{"ok":true,"data":[]}'
+        event = {"type": "purge_url", "method": "invalidate", "url": cache.MIRROR,
+                 "date": "01-01", "time": "09:54"}
+        recorded = json.dumps({"ok": True, "data": [event]}).encode()
+        for final in (OLD, CURRENT):
+            f = Network([OLD] * 6 + [final], api=(200, b'{}'))
+            f.replies[cache.RECENT] = deque([empty, empty, recorded])
+            ok, lines, failed = f.run()
+            self.assertEqual(ok, final == CURRENT)
+            self.assertFalse(failed)
+            self.assertIn("新增了原地址", " ".join(lines))
+            self.assertEqual(f.calls.count(cache.MIRROR_PURGE), 1)
+
+    def test_positive_response_without_job_id_still_requires_delivery(self):
+        for response in (b'{"ok":true}', b'{"success":true}'):
+            f = Network([OLD] * 7, api=(200, response))
+            ok, lines, failed = f.run()
+            self.assertFalse(ok or failed)
+            self.assertIn("已受理", " ".join(lines))
+            self.assertEqual(f.calls.count(cache.MIRROR_PURGE), 1)
+
+    def test_historical_or_unrelated_receipts_are_not_confirmation(self):
+        event = {"type": "purge_url", "method": "invalidate", "url": cache.MIRROR,
+                 "date": "01-01", "time": "09:54"}
+        previous = json.dumps({"ok": True, "data": [event]}).encode()
+        other = dict(event, url=cache.MIRROR + ".other", time="09:55")
+        updated = json.dumps({"ok": True, "data": [other, event]}).encode()
+        f = Network([OLD, OLD], api=(200, b'{}'))
+        f.replies[cache.RECENT] = deque([previous, updated, updated])
+        ok, lines, failed = f.run()
+        self.assertFalse(ok)
+        self.assertTrue(failed)
+        self.assertNotIn(other["url"], " ".join(lines))
+        self.assertEqual(f.calls.count(cache.MIRROR_PURGE), 1)
 
     def test_errors_do_not_disclose_or_resubmit(self):
         for code in [0, 200, 301, 401, 403, 429, 500]:
@@ -99,7 +136,7 @@ class CacheTest(TestCase):
         self.assertEqual(f.calls, [cache.MIRROR])
 
     def test_restrict_api_and_no_redirects(self):
-        for link in (cache.MIRROR, cache.PUBLIC_PURGE, "https://example.org"):
+        for link in (cache.MIRROR, cache.PUBLIC_PURGE, cache.RECENT, "https://example.org"):
             with self.assertRaises(ValueError):
                 cache.request(link, KEY)
         self.assertIsNone(cache.NoRedirect().redirect_request())

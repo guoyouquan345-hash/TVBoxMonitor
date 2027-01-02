@@ -1647,6 +1647,24 @@
       "type": 0,
       "url": "https://cdn.jsdmirror.com/gh/suxuang/myIPTV@main/ipv4.m3u",
       "timeout": 12
+    },
+    {
+      "name": "分享者直播",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.com/gh/maoystv/6@main/TV/live20220813.txt",
+      "timeout": 12
+    },
+    {
+      "name": "gambiarras",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.com/gh/gambiarras/legal-iptv@refs/heads/main/playlist.m3u",
+      "timeout": 12
+    },
+    {
+      "name": "ZBDS",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "timeout": 12
     }
   ],
   "parses": []
